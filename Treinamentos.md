@@ -8,14 +8,16 @@
 
 3 - [Linux: Da migração à administração do sistema operacional ](https://www.udemy.com/curso-de-migracao-para-linux-toca-do-tux/)<br>
 
+4 - [Curso Administrador de Redes Linux](https://www.udemy.com/administrador-de-redes-linux/)<br>
+
      LPIC-I 101 Exame 101-400
      LPIC-I 102 Exame 102-400
 
-4 - [Red Hat Enterprise Linux 7.2 / CentOS 7](https://www.udemy.com/red-hat-enterprise-linux-centos/)<br>
+5 - [Red Hat Enterprise Linux 7.2 / CentOS 7](https://www.udemy.com/red-hat-enterprise-linux-centos/)<br>
 
-5 - [Red Hat Enterprise Linux 8 ](https://www.udemy.com/red-hat-enterprise-linux-8/)<br>
+6 - [Red Hat Enterprise Linux 8 ](https://www.udemy.com/red-hat-enterprise-linux-8/)<br>
 
-6 - [Analista De Suporte Linux Red Hat](https://www.udemy.com/analista-de-suporte-linux-red-hat/)<br>
+7 - [Analista De Suporte Linux Red Hat](https://www.udemy.com/analista-de-suporte-linux-red-hat/)<br>
 
-7 - [Curso preparatório para o RHCSA e RHCE V7](https://www.udemy.com/rhcsa-rhce/)<br>
+8 - [Curso preparatório para o RHCSA e RHCE V7](https://www.udemy.com/rhcsa-rhce/)<br>
 
