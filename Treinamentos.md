@@ -10,7 +10,8 @@
 
 4 - [Curso Administrador de Redes Linux](https://www.udemy.com/administrador-de-redes-linux/)<br>
 
-5 - [Ferramentas Para SysAdmin & Administradores De Redes](https://www.udemy.com/monitoramentolinux/)<br>
+5 - [Ferramentas Para SysAdmin & Administradores De Redes](https://www.udemy.com/ferramentasparasysadmin/)<br>
+
      LPIC-I 101 Exame 101-400
      LPIC-I 102 Exame 102-400
 
