@@ -15,11 +15,11 @@
      LPIC-I 101 Exame 101-400
      LPIC-I 102 Exame 102-400
 
-5 - [Red Hat Enterprise Linux 7.2 / CentOS 7](https://www.udemy.com/red-hat-enterprise-linux-centos/)<br>
+6 - [Red Hat Enterprise Linux 7.2 / CentOS 7](https://www.udemy.com/red-hat-enterprise-linux-centos/)<br>
 
-6 - [Red Hat Enterprise Linux 8 ](https://www.udemy.com/red-hat-enterprise-linux-8/)<br>
+7 - [Red Hat Enterprise Linux 8 ](https://www.udemy.com/red-hat-enterprise-linux-8/)<br>
 
-7 - [Analista De Suporte Linux Red Hat](https://www.udemy.com/analista-de-suporte-linux-red-hat/)<br>
+8 - [Analista De Suporte Linux Red Hat](https://www.udemy.com/analista-de-suporte-linux-red-hat/)<br>
 
-8 - [Curso preparatório para o RHCSA e RHCE V7](https://www.udemy.com/rhcsa-rhce/)<br>
+9 - [Curso preparatório para o RHCSA e RHCE V7](https://www.udemy.com/rhcsa-rhce/)<br>
 
