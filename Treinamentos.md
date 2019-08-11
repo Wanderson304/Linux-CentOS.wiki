@@ -22,7 +22,8 @@
 
      LPIC-I 102 Exame 102-400 (Etapa 2)
 
-     Após realizar as duas últimas provas acima você obtém a certificação de Administrador de Sistemas Linux
+     Após realizar as duas últimas provas acima você obtém a certificação<br>
+     de Administrador de Sistemas Linux
 
 9 - [Curso preparatório para o RHCSA e RHCE V7](https://www.udemy.com/rhcsa-rhce/)<br>
 
