@@ -9,6 +9,7 @@
 -- yum update <br>
 
 - Aplicar as atualizações<br>
+-- yum install epel* -y <br>
 -- yum upgrade <br>
 
 
