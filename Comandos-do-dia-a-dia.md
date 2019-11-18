@@ -18,6 +18,13 @@
 - Exibir arquivos ocultos <br>
 -- ls -a (arquivos ocultos inian com o ponto Ex: .bash)
 
+- Executando ls -l + ls -a <br>
+-- ls -la <br>
+
+- Exibir arquivos de um diretório especifico <br>
+-- ls -l /[Caminhp_da_pas_ou_diretório] <br>
+
+
 
 
 
