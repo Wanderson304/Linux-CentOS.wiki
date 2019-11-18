@@ -24,7 +24,11 @@
 - Exibir arquivos de um diretório especifico <br>
 -- ls -l /[Caminhp_da_pas_ou_diretório] <br>
 
+- Exibir o tamanho dos arquivos em k, kb e GB <br>
+-- ls -lh /[var]/ <br>
 
+- Exibir arquivos diretórios principais e subdiretórios <br>
+-- ls -lR /[var]<br>
 
 
 
