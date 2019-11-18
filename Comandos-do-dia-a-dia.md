@@ -12,6 +12,11 @@
 -- yum install epel* -y <br>
 -- yum upgrade <br>
 
+- Exibir permissões de arquivos e diretórios.
+-- ls -l [Saiba mais](https://canaltech.com.br/linux/entendendo-e-configurando-permissoes-de-arquivos-e-pastas-no-linux/) <br>
+
+
+
 
 
 
