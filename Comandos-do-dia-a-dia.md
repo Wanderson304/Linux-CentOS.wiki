@@ -33,8 +33,13 @@
 - Exibir o tamanho dos arquivos em k, kb e GB <br>
 -- ls -lh /[var]/ <br>
 
-- Exibir arquivos diretórios principais e subdiretórios <br>
+- Exibir arquivos: diretórios principais e subdiretórios <br>
 -- ls -lR /[var]<br>
+
+- Exibir arquivos de um diretório em ordem alfabética
+-- ls -lhs
+
+
 
 
 
