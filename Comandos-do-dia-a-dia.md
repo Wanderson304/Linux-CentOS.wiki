@@ -45,8 +45,13 @@
 -- Azul Oceano: Link. Arquivos linkados <br>
 -- Azul escuro: Diretório <br>
 -- Vermelho: Arquivos compactados <br>
--- Cinza: Arquivos padrões dosistema <br>
+-- Cinza: Arquivos padrões do sistema <br>
+-- Amarelo: Arquivos especiais - Endereçamento de Hardware <br>
+-- Roxo: Arquivos de imagem e vídeos <br>
+-- Laranja: Arquivo de pipi (Executa dois processos) <br>
 
+- Criar um arquivo <br>
+-- touch [nome_do_arquivo] <br>
 
 
 
