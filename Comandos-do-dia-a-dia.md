@@ -39,7 +39,13 @@
 - Exibir arquivos de um diretório em ordem alfabética
 -- ls -lhs
 
+- Significado das cores dos arquivos
 
+-- Verde: Executável <br>
+-- Azul Oceano: Link. Arquivos linkados <br>
+-- Azul escuro: Diretório <br>
+-- Vermelho: Arquivos compactados <br>
+-- Cinza: Arquivos padrões dosistema <br>
 
 
 
