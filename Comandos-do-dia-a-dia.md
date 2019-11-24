@@ -53,6 +53,14 @@
 - Criar um arquivo <br>
 -- touch [nome_do_arquivo] <br>
 
+- Abrir um diretório<br>
+-- CD /[Diretorio_ou_pasta] <br>
+
+- Abrir uma pasta<br>
+-- CD [Pasta] <br>
+
+
+
 
 
 
