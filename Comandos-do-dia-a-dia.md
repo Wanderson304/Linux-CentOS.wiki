@@ -59,6 +59,9 @@
 - Abrir uma pasta<br>
 -- CD [Pasta] <br>
 
+- Voltar para o diretório de inicio <br>
+-- CD <br>
+
 
 
 
