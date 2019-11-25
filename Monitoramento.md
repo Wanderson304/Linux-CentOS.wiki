@@ -1,6 +1,10 @@
 
 **Monitoramento**
 
+**Treinamentos**
+
+[Monitoramento de Servidores Linux](https://www.udemy.com/course/monitoramentolinux/) <br>
+
 
 **Artigos**
 
