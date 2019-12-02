@@ -62,6 +62,11 @@
 - Voltar para o diretório de inicio <br>
 -- CD <br>
 
+- Exibir o diretório onde o usuário está <br>
+-- PWD <br>
+
+
+
 
 
 
