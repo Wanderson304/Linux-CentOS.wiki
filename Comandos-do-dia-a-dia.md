@@ -73,9 +73,9 @@
 - O . significa o diretório atual em que você está <br>
 -- cp [/var/log/messages] .  <br>
 
-- Cópia pastas e diretórios para o diretório atual que que você está<br>
-- O paramento -r indica que os subdiretórios serão copiados.
--- cd -r [/usr/share/doc/] .
+- Cópia pastas e diretórios para o diretório atual que que você está <br>
+- O paramento -r indica que os subdiretórios serão copiados. <br>
+-- cd -r [/usr/share/doc/] . <br>
 
 
 
