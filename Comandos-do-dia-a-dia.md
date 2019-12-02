@@ -36,7 +36,7 @@
 - Exibir arquivos: diretórios principais e subdiretórios <br>
 -- ls -lR /[Nome_do_diretório] <br>
 
-- Exibir arquivos de um diretório em ordem alfabética
+- Exibir arquivos de um diretório em ordem alfabética <br>
 -- ls -lhs
 
 - Significado das cores dos arquivos
