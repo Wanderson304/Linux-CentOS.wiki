@@ -34,7 +34,7 @@
 -- ls -lh /[var]/ <br>
 
 - Exibir arquivos: diretórios principais e subdiretórios <br>
--- ls -lR /[var]<br>
+-- ls -lR /[Nome_do_diretório] <br>
 
 - Exibir arquivos de um diretório em ordem alfabética
 -- ls -lhs
@@ -64,6 +64,22 @@
 
 - Exibir o diretório onde o usuário está <br>
 -- PWD <br>
+
+- Criar um diretório <br>
+-- mkdir [Nome_da_pasta] <br>
+
+- Cópia um arquivo de um diretório para o diretório atual que que você está <br>
+- O caminho /var/log/messages é o local da onde o arquivo será copiado. <br>
+- O . significa o diretório atual em que você está <br>
+-- cp [/var/log/messages] .  <br>
+
+- Cópia pastas e diretórios para o diretório atual que que você está<br>
+- O paramento -r indica que os subdiretórios serão copiados.
+-- cd -r [/usr/share/doc/] .
+
+
+
+
 
 
 
