@@ -69,20 +69,20 @@
 -- mkdir [Nome_da_pasta] <br>
 
 - Remover um diretório vazio <br>
-- Obs: rmdir remove apenas diretórios vazios <br>
+  Obs: rmdir remove apenas diretórios vazios <br>
 -- rmdir [Nome_do_diretório] <br>
 
 - Remover um diretório com arquivos <br>
-- -rf froça a remoção <br>
+  -rf força a remoção <br>
 -- rm -rf aulax <br>
 
 - Cópia um arquivo de um diretório para o diretório atual que que você está <br>
-- O caminho /var/log/messages é o local da onde o arquivo será copiado. <br>
-- O . significa o diretório atual em que você está <br>
+  O caminho /var/log/messages é o local da onde o arquivo será copiado. <br>
+  O . significa o diretório atual em que você está <br>
 -- cp [/var/log/messages] .  <br>
 
 - Cópia pastas e diretórios para o diretório atual que que você está <br>
-- O paramento -r indica que os subdiretórios serão copiados. <br>
+  O paramento -r indica que os subdiretórios serão copiados. <br>
 -- cd -r [/usr/share/doc/] . <br>
 
 
