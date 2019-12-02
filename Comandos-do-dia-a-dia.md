@@ -78,7 +78,7 @@
 
 - Cópia um arquivo de um diretório para o diretório atual que que você está <br>
   O caminho /var/log/messages é o local da onde o arquivo será copiado. <br>
-  O . significa o diretório atual em que você está <br>
+  O ponto no final significa o diretório atual em que você está <br>
 -- cp [/var/log/messages] .  <br>
 
 - Cópia pastas e diretórios para o diretório atual que que você está <br>
