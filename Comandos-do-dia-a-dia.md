@@ -50,6 +50,8 @@
 -- Roxo: Arquivos de imagem e vídeos <br>
 -- Laranja: Arquivo de pipi (Executa dois processos) <br>
 
+**Arquivos e Diretórios**
+
 - Criar um arquivo <br>
 -- touch [nome_do_arquivo] <br>
 
@@ -84,6 +86,8 @@
 - Cópia pastas e diretórios para o diretório atual que que você está <br>
   O paramento -r indica que os subdiretórios serão copiados. <br>
 -- cd -r [/usr/share/doc/] . <br>
+
+**Mover arquivos**
 
 - Mover uma pasta para o diretório atual<br>
 -- mv /home/[aula2] .cd
