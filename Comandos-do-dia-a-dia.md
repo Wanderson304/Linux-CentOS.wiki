@@ -85,6 +85,19 @@
   O paramento -r indica que os subdiretórios serão copiados. <br>
 -- cd -r [/usr/share/doc/] . <br>
 
+- Mover uma pasta para o diretório atual<br>
+-- mv /home/[aula2] .cd
+
+- Renomear uma arquivo, pasta ou diretório <br>
+-- Obs: É preciso está dentro do diretório onde os arquivos serão renomeados. <br>
+-- mv [nome_antigo] [novo_nome] <br>
+
+- Exibir data do sistema <br>
+-- date <br>
+
+- Exibir data do sistema formatada Dia-Mês-Ano [Saiba Mais](https://www.vivaolinux.com.br/artigo/Trabalhando-com-datas-no-Linux)<br>
+-- date +%d-%m-%y <br>
+
 
 
 
