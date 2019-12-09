@@ -98,7 +98,11 @@
 - Exibir data do sistema formatada Dia-Mês-Ano [Saiba Mais](https://www.vivaolinux.com.br/artigo/Trabalhando-com-datas-no-Linux)<br>
 -- date +%d-%m-%y <br>
 
+- Alterar a hora do sistema <br>
+-- date -s "[02:51]" <br>
 
+- Alterar a data do sistema <br>
+-- date -s "[aaaa-mm-dd]" <br>
 
 
 
