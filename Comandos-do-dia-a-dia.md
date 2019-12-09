@@ -104,6 +104,16 @@
 - Alterar a data do sistema <br>
 -- date -s "[aaaa-mm-dd]" <br>
 
+- Exibir calendariao atual <br>
+-- cal <br>
+
+- Exibir calendário mês e ano especifico <br>
+-- cal [7] [ano] <br>
+
+- Exibir calendário completo em formato de dias do ano<br>
+-- cal -j [2018] <br>
+
+
 
 
 
