@@ -117,7 +117,7 @@
 - Exibir calendário completo em formato de dias do ano<br>
 -- cal -j [2018] <br>
 
-**Verificação memoria, espaço e disco**
+**Verificação memoria e espaço em disco**
 
 - Exibir uso de memoria <br>
 -- free <br>
