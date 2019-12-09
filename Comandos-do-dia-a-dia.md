@@ -117,6 +117,27 @@
 - Exibir calendário completo em formato de dias do ano<br>
 -- cal -j [2018] <br>
 
+**Verificação memoria, espaço e disco**
+
+- Exibir uso de memoria <br>
+-- free <br>
+
+- Exibir espaço em disco em bytes<br>
+-- df <br>
+
+- Exibir espaço em disco em MB<br>
+-- df -h <br>
+
+- Exibir o espaço em disco usado por cada diretório <br>
+-- du -h <br>
+
+- Exibir o espaço em disco usado apenas do opt<br>
+-- du -h opt /opt<br>
+
+
+
+
+
 
 
 
