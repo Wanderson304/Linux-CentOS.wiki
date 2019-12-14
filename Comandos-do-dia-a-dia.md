@@ -142,8 +142,15 @@
 - Ir para o final da linha do cmd <br>
 -- Ctrl + E 
 
+- Aproximar a letra da direita a letra da esquerda. <br>
+-- O curso deve está posicionado embaixo da letra da esquerda. <br>
+-- Ctrl + E <br>
 
+- Enter <br>
+-- Ctrl + J <br>
 
+- Alto completar dos ultimos comandos digitados <br>
+-- Ctrl + R <br> 
 
 
 
