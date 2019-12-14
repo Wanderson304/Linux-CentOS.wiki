@@ -134,6 +134,13 @@
 - Exibir o espaço em disco usado apenas do opt<br>
 -- du -h opt /opt<br>
 
+**Comandos de atalho do Shell**
+
+-- Ctrl + A (Inicio da linha do cmd <br>
+-- Ctrl + E (Final da linha do cmd <br>
+
+
+
 
 
 
