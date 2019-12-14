@@ -136,8 +136,12 @@
 
 **Comandos de atalho do Shell**
 
--- Ctrl + A (Inicio da linha do cmd <br>
--- Ctrl + E (Final da linha do cmd <br>
+- Ir para o inicio da linha do cmd <br>
+-- Ctrl + A 
+
+- Ir para o final da linha do cmd <br>
+-- Ctrl + E 
+
 
 
 
