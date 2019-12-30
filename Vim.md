@@ -1,0 +1,27 @@
+**Vim**
+
+
+- Abrir um arquivo <br>
+  -- vim [nome do arquivo] <br>
+
+- Iniciar modo inserção <br>
+  -- Aperte insert ou **i** <br>
+
+- Voltar para o modo de comandos <br>
+  -- Aperte a tecla **Esc**. <br>
+
+- Copiar uma linha <br>.
+  -- Posicione o cursor na primeira letra da linha <br>
+  -- Que deseja cópiar em seguida aperte **yy** <br>
+
+- Copiar mais de uma linha <br>
+  -- Posicione o cursor na primeira letra da primeira linha<br>
+  -- Aperte o número de linha que deseja copiar a partir da primeira selecionada <br>
+  -- Aperte **yy** <br>
+  
+- Colar uma ou mais linha <br>
+  -- Aperte **P** após copiar um conteúdo <br>
+
+- Sair e salvar <br>
+  -- :q! aperte enter <br>
+
