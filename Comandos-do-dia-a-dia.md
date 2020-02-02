@@ -149,8 +149,12 @@
 - Enter <br>
 -- Ctrl + J <br>
 
-- Alto completar dos ultimos comandos digitados <br>
+- Alto completar dos últimos comandos digitados <br>
 -- Ctrl + R <br> 
+
+
+
+
 
 
 
