@@ -25,5 +25,9 @@
 - Sair e salvar <br>
   -- :q! aperte enter <br>
 
+Parei em 1:45 ...
+
+
+
 
 
