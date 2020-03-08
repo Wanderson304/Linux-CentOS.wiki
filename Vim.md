@@ -23,7 +23,8 @@
   -- Aperte **P** após copiar um conteúdo <br>
 
 - Sair e salvar <br>
-  -- :q! aperte enter <br>
+  -- :q! Sair sem salvar <br>
+  -- :wq Sair e salvar <br>
 
 Obs: Crie um arquivo ulx1 (vim ulx1)
 
