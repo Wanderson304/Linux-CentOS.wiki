@@ -18,6 +18,9 @@
   -- Posicione o cursor na primeira letra da primeira linha<br>
   -- Aperte o número de linha que deseja copiar a partir da primeira selecionada <br>
   -- Aperte **yy** <br>
+
+- Desfazer ultima ação. <br>
+  -- o <br>
   
 - Colar uma ou mais linha <br>
   -- Aperte **P** após copiar um conteúdo <br>
