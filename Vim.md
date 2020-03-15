@@ -31,6 +31,7 @@
   -- :q! Sair sem salvar <br>
   -- :wq Sair e salvar <br>
   -- :wq! Forçar a Gravação do arquivo e sair <br>
+  -- :x Forçar a Gravação do arquivo e sair <br>
 
 Obs: Crie um arquivo ulx1 (vim ulx1)
 
