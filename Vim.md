@@ -26,8 +26,11 @@
   -- Aperte **P** após copiar um conteúdo <br>
 
 - Sair e salvar <br>
+  -- :w Gravar o arquivo <br>
+  -- :w! Forçar a Gravação do arquivo <br>
   -- :q! Sair sem salvar <br>
   -- :wq Sair e salvar <br>
+  -- :wq! Forçar a Gravação do arquivo e sair <br>
 
 Obs: Crie um arquivo ulx1 (vim ulx1)
 
