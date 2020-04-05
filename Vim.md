@@ -47,6 +47,13 @@
      Aperte **: .! [comando]** a saída será salva no arquivo atual. <br>
 
 
+  -- Exibir números de linhas no terminal <br>
+     :set number <br>
+  
+  -- Remover o números de linhas no terminal <br>
+     :set nonumber <br>
+
+
 Obs: Crie um arquivo ulx1 (vim ulx1) <br>
 
 
