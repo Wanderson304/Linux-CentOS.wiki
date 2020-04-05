@@ -35,7 +35,7 @@
 
 - Comandos localiação, visualização e posicionamento <br>
   -- Shift + G Desloca o cursor para última linha do texto<br>
-  -- :[número] Desloca o cursor para a posição da linha especificada.
+  -- :[número] Desloca o cursor para a posição da linha especificada. <br>
       Exe: Linha linha 3 do texto :3.
   -- Executar comandos do terminal dentro do vim <br>
      Aperte **:** em seguida digite o comando desejado <br>
