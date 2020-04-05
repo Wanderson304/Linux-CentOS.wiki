@@ -37,12 +37,17 @@
   -- Shift + G Desloca o cursor para última linha do texto<br>
   -- :[número] Desloca o cursor para a posição da linha especificada. <br>
       Exe: Linha linha 3 do texto :3.
-  -- Executar comandos do terminal dentro do vim <br>
-     Aperte **:** em seguida digite o comando desejado <br>
+
+  -- Executar comandos do terminal dentro do vim (Sem salvar a saída no arquivo atual)<br>
+     Aperte **:[comando]** em seguida digite o comando desejado <br>
      Pode ser usado para abrir algum diretório de certificar-se se certo <br>
      documento está lá <br>
 
-Obs: Crie um arquivo ulx1 (vim ulx1)
+  -- Executar comandos do terminal dentro do vim (E salvar a saída no arquivo atual)<br>
+     Aperte **: .! [comando]** a saída será salva no arquivo atual. <br>
+
+
+Obs: Crie um arquivo ulx1 (vim ulx1) <br>
 
 
 
