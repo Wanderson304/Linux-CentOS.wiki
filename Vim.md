@@ -33,6 +33,11 @@
   -- :wq! Forçar a Gravação do arquivo e sair <br>
   -- :x Forçar a Gravação do arquivo e sair <br>
 
+- Comandos localiação, visualização e posicionamento <br>
+  -- Shift + G Desloca o cursor para última linha do texto<br>
+  -- :[número] Desloca o cursor para a posição da linha especificada.
+      Exe: Linha linha 3 do texto :3.
+
 Obs: Crie um arquivo ulx1 (vim ulx1)
 
 
