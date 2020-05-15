@@ -1,6 +1,8 @@
 
 **Comandos do dia a dia** 
 
+Senha de teste: ja5555221 <br>
+
 **Obs:**<br>
 
          Os comandos a seguir devem ser executados no Prompt de Comando da instância.<br>
