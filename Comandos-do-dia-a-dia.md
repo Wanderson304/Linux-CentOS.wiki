@@ -154,6 +154,11 @@ Senha de teste: ja5555221 <br>
 - Alto completar dos últimos comandos digitados <br>
 -- Ctrl + R <br> 
 
+- Verificar se uma aplicação está instalada <br>
+-- rpm -qa | grep ssh <br>
+
+
+
 
 
 
