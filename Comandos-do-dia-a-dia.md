@@ -157,6 +157,9 @@ Senha de teste: ja5555221 <br>
 - Verificar se uma aplicação está instalada <br>
 -- rpm -qa | grep ssh <br>
 
+**COMANDOS DE ADMINISTRAÇÃO** <br>
+
+[tail](http://www.bosontreinamentos.com.br/linux/comando-tail-mostrar-o-final-de-um-arquivo-de-texto-no-linux/) - Mostrar o final de um arquivo de texto no Linux<br>
 
 
 
