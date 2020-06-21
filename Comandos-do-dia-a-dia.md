@@ -7,7 +7,8 @@ Senha de teste: ja5555221 <br>
 
          Os comandos a seguir devem ser executados no Prompt de Comando da instância.<br>
          Os dados em colchetes devem ser alterados para seu contexto atual.
-         Os traços (--) não faz parte dos comandos
+         Os traços (--) não faz parte dos comandos <br>
+         Ctrl (Direito) + F, saí do modo escalonado <br>
 
 [CentOS 7 - Guia prático pós-instalação](https://www.vivaolinux.com.br/artigo/CentOS-7-Guia-pratico-pos-instalacao)<br>
 
