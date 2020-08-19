@@ -162,8 +162,13 @@ Senha de teste: ja5555221 <br>
 
 [tail](http://www.bosontreinamentos.com.br/linux/comando-tail-mostrar-o-final-de-um-arquivo-de-texto-no-linux/) - Mostrar o final de um arquivo de texto no Linux<br>
 
+**Gerênciar Serviços** <br>
 
+- Iniciar serviço [Saiba mais](https://www.hardware.com.br/tutoriais/entendendo-como-linux-funciona/ativando-desativando-servicos.html)<br>
+-- sudo systemctl start [service_name] <br>
 
+- Parar serviço [Saiba mais](https://www.hardware.com.br/tutoriais/entendendo-como-linux-funciona/ativando-desativando-servicos.html)<br>
+-- sudo systemctl stop [service_name] <br>
 
 
 
