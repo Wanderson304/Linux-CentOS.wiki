@@ -4,6 +4,12 @@
 [Gestão de segurança no Linux](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informcao/wiki/5.0-Segurança-em-ambiente-Linux) <br>
 [Linux Privilege Escalation for Beginners](https://www.udemy.com/course/linux-privilege-escalation-for-beginners/) <br>
 
+**Treinamento**
+
+1 - [Segurança da Informação | Ataque vs Defesa](https://www.linuxforce.com.br/curso-linux/curso-seguranca-da-informacao-ataque-vs-defesa/) <br>
+2 - [Curso Pentest Profisisonal - Segurança Hacker !](https://www.linuxforce.com.br/curso-linux/curso-pentest-profiossional-seguranca-hacker/) <br>
+3 - [Curso Blindagem de Servidores Linux | ISO 27002](https://www.linuxforce.com.br/curso-linux/curso-blindagem-servidores-linux/) <br>
+
 **Hardening**
 
 [Como fazer o Hardening do seu servidor Linux](https://www.untanglebrasil.com.br/como-fazer-o-hardening-do-seu-servidor-linux/) <br>
