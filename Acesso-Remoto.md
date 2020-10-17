@@ -1,0 +1,9 @@
+**Acesso Remoto**
+
+
+**Treinamentos**
+
+1 - [Curso GNU Linux - Aula 27 - Processos](https://www.youtube.com/watch?v=tYpd8y-6N-U&list=PLuf64C8sPVT9L452PqdyYCNslctvCMs_n&index=27) <br>
+2 - [Curso GNU Linux - Aula 28 - Processos](https://www.youtube.com/watch?v=j11Gb0S41JA&list=PLuf64C8sPVT9L452PqdyYCNslctvCMs_n&index=28) <br>
+3 - [Curso GNU Linux - Aula 29 - Processos](https://www.youtube.com/watch?v=fFL315uCMIE&list=PLuf64C8sPVT9L452PqdyYCNslctvCMs_n&index=29) <br>
+4 - [Curso GNU Linux - Aula 30 - Processos](https://www.youtube.com/watch?v=Ypv5ahAIhBg&list=PLuf64C8sPVT9L452PqdyYCNslctvCMs_n&index=30) <br>
