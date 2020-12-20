@@ -1,6 +1,8 @@
 **Vim**
 
 
+[Comandos básicos de VI](https://canaltech.com.br/linux/conheca-e-aprenda-a-usar-o-editor-vim-no-linux/) <br>
+
 - Abrir um arquivo <br>
   -- vim [nome do arquivo] <br>
 
