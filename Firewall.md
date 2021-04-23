@@ -3,7 +3,7 @@
 **Formação**
 
 [ Firewall com Linux - Netfilter](https://www.youtube.com/watch?v=KphArL-8RjA&t=8s) <br>
-[]() <br>
+[DICAS SOBRE COMO USAR O FIREWALLD NO CENTOS 7](https://www.youtube.com/watch?v=rRLXM3eOrrQ) <br>
 
 
 **Outros**
