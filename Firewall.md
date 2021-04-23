@@ -13,6 +13,7 @@
 6.3 - [CentOS: Configurar Firewall con Shorewall](https://www.youtube.com/watch?v=DPw2REc7LAg) <br>
 
 Associado a [Fireall](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Firewall/_edit) <br>
+
 **Outros**
 
 [Comandos de Firewall](https://central.rapidcloud.com.br/index.php/knowledgebase/49/Desligando-o-Firewall-do-CentOS-7.html) <br>
