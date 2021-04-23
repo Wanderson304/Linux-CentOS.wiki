@@ -8,6 +8,10 @@
 4 - [IPTABLES no Linux Ubuntu Debian para Firewall e Redirecionamento de portas - Aula teórica Parte 2](https://www.youtube.com/watch?v=mv2a1GDnwNs) <br>
 5 - [IPTABLES no Linux Ubuntu Debian para Firewall e Redirecionamento de portas - Aula teórica Parte 3](https://www.youtube.com/watch?v=JjnAJl0oGeI) <br>
 
+6.1 - [RHCE Training - Configuring Firewalld in RHEL 7](https://www.youtube.com/watch?v=jgErVHBz7XI) <br>
+6.2 - [Comandos básicos Gnu/linux RedHat 7-Firewalld](https://www.youtube.com/watch?v=jq0oyA6hi7Q) <br>
+6.3 - [CentOS: Configurar Firewall con Shorewall](https://www.youtube.com/watch?v=DPw2REc7LAg) <br>
+
 
 **Outros**
 
