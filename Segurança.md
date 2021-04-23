@@ -6,6 +6,7 @@
 
 **Treinamento**
 
+0 - [Curso Linux Security Level 1](https://www.youtube.com/watch?v=qvNyS1Egbik&list=PLbEOwbQR9lqy05FuJS5N7MPfz3iUiA_4F) <br>
 1 - [Segurança da Informação | Ataque vs Defesa](https://www.linuxforce.com.br/curso-linux/curso-seguranca-da-informacao-ataque-vs-defesa/) <br>
 2 - [Curso Pentest Profisisonal - Segurança Hacker !](https://www.linuxforce.com.br/curso-linux/curso-pentest-profiossional-seguranca-hacker/) <br>
 3 - [Curso Blindagem de Servidores Linux | ISO 27002](https://www.linuxforce.com.br/curso-linux/curso-blindagem-servidores-linux/) <br>
