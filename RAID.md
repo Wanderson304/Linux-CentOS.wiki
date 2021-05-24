@@ -1,0 +1,3 @@
+**RAID**
+
+[COMO configurar o RAID-1 no GNU/Linux Ubuntu 18.04.x LTS](https://www.youtube.com/watch?v=HqBu0wr0iyw) <br>
