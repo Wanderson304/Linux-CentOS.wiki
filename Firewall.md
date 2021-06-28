@@ -18,3 +18,4 @@ Associado a [Firewall Iptables](https://github.com/Wanderson304/GSI-Gestao-da-Se
 
 [Comandos de Firewall](https://central.rapidcloud.com.br/index.php/knowledgebase/49/Desligando-o-Firewall-do-CentOS-7.html) <br>
 [How to Start and Enable Firewalld on CentOS 7](https://www.liquidweb.com/kb/how-to-start-and-enable-firewalld-on-centos-7/) <br>
+[Como listar e excluir regras de firewall do Iptables](https://www.digitalocean.com/community/tutorials/how-to-list-and-delete-iptables-firewall-rules-pt) <br/>
