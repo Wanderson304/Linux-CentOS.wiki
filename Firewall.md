@@ -21,3 +21,4 @@ Associado a [Firewall Iptables](https://github.com/Wanderson304/GSI-Gestao-da-Se
 [Como listar e excluir regras de firewall do Iptables](https://www.digitalocean.com/community/tutorials/how-to-list-and-delete-iptables-firewall-rules-pt) <br/>
 [Protegendo seu servidor com IPTables](https://www.alura.com.br/artigos/protegendo-seu-servidor-com-iptables) <br>
 [Liberar acesso a um IP](https://www.alura.com.br/artigos/protegendo-seu-servidor-com-iptables) <br>
+[Disable & Verify Firewall](https://wiki.fogproject.org/wiki/index.php?title=Disable_%26_Verify_Firewall) <br>
