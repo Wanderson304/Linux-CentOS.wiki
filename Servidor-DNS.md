@@ -6,6 +6,7 @@
 
 **Outros**
 
+[Como instalar o Bind DNS no Ubuntu 20.04 Server (Setup / Configure)](https://cloudinfrastructureservices.co.uk/how-to-install-bind-dns-on-ubuntu-20-04-server-setup-configure/) <br>
 [**How to Uninstall bind9 in Linux with apt-get?**](https://www.shorttutorials.com/apt-get-commands/remove-bind9.html) <br>
 [How to uninstall or remove bind9 software package from Ubuntu 17.04 (Zesty Zapus)](https://www.thelinuxfaq.com/ubuntu/ubuntu-17-04-zesty-/bind9?type=uninstall) <br>
 
