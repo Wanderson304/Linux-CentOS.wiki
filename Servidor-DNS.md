@@ -4,6 +4,8 @@
 [Instalando e configurando o Serviço DNS na rede com Linux com BIND9 - Parte 2](https://www.youtube.com/watch?v=SSzdIHGYSZw) <br>
 [Instalando e configurando o Serviço DNS na rede com Linux com BIND9 - Parte 3](https://www.youtube.com/watch?v=HHq7NbddFPg) <br>
 
+[COMO INSTALAR E CONFIGURAR UM SERVIDOR DNS NO UBUNTU - BIND9](https://www.youtube.com/watch?v=PE4ejgbZYRo&t=6s) [[Boa]]<br>
+
 **Outros**
 
 [Como instalar o Bind DNS no Ubuntu 20.04 Server (Setup / Configure)](https://cloudinfrastructureservices.co.uk/how-to-install-bind-dns-on-ubuntu-20-04-server-setup-configure/) <br>
