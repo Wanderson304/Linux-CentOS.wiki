@@ -11,6 +11,7 @@ Senha de teste: ja5555221 <br>
          Ctrl (Direito) + F, saí do modo escalonado <br>
 
 [CentOS 7 - Guia prático pós-instalação](https://www.vivaolinux.com.br/artigo/CentOS-7-Guia-pratico-pos-instalacao)<br>
+[Como excluir arquivos e diretórios no terminal Linux](https://www.delftstack.com/pt/howto/linux/how-to-delete-files-and-directories-in-linux-terminal/#:~:text=Podemos%20excluir%20Arquivos%20e%20Diret%C3%B3rios,ser%20utilizados%20para%20excluir%20diret%C3%B3rios.) <br>
 
 **ATUALIZAR SISTEMA**
 
