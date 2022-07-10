@@ -17,6 +17,7 @@ Associado a [Firewall Iptables](https://github.com/Wanderson304/GSI-Gestao-da-Se
 
 **Outros**
 
+[**Como configurar um firewall usando o firewalld no CentOS 8**](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-using-firewalld-on-centos-8-pt) <br> 
 [**CentOS 8 Desativar Firewall**](https://linuxhint.com/disable-firewall-centos-8/) <br>
 [**How to Stop and Disable Firewall on CentOS 8**](https://linoxide.com/stop-and-disable-firewall-on-centos/) <br>
 [Como configurar um firewall usando o firewalld no CentOS 8](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-using-firewalld-on-centos-8-pt) <br>
@@ -29,4 +30,4 @@ Associado a [Firewall Iptables](https://github.com/Wanderson304/GSI-Gestao-da-Se
 
 **Erros**
 
-[[Firewalld is not running [closed]](https://stackoverflow.com/questions/63085297/firewalld-is-not-running) <br>
+[Firewalld is not running [closed]](https://stackoverflow.com/questions/63085297/firewalld-is-not-running) <br>
