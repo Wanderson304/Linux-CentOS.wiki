@@ -17,11 +17,11 @@
 
 **Permissão de chave ssh para Windows vi cmd**
 
-# [Source:]( https://stackoverflow.com/a/43317244)  <br>
+[**Source:**]( https://stackoverflow.com/a/43317244)  <br>
 $path = ".\keyParsr3.pem" <br>
-# Reset to remove explict permissions <br>
+ - Reset to remove explict permissions <br>
 icacls.exe $path /reset <br>
-# Give current user explicit read-permission <br>
+ - Give current user explicit read-permission <br>
 icacls.exe $path /GRANT:R "$($env:USERNAME):(R)" <br>
-# Disable inheritance and remove inherited permissions <br>
+- Disable inheritance and remove inherited permissions <br>
 icacls.exe $path /inheritance:r <br>
