@@ -14,3 +14,14 @@
 [How to Remote Desktop from windows to Centos server](https://www.youtube.com/watch?v=czDl0T1IA5w) <br>
 [Error WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED](https://www.digitalocean.com/community/questions/warning-remote-host-identification-has-changed)- [[Solução]] <br>
 [Error WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED](https://stackoverflow.com/questions/69146757/sshing-to-raspberry-pi-returns-middle-man-attack) - [[Solução II]]<br>
+
+**Permissão de chave ssh para Windows vi cmd**
+
+# [Source:]( https://stackoverflow.com/a/43317244)  <br>
+$path = ".\keyParsr3.pem" <br>
+# Reset to remove explict permissions <br>
+icacls.exe $path /reset <br>
+# Give current user explicit read-permission <br>
+icacls.exe $path /GRANT:R "$($env:USERNAME):(R)" <br>
+# Disable inheritance and remove inherited permissions <br>
+icacls.exe $path /inheritance:r <br>
