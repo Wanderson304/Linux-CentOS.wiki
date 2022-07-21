@@ -18,6 +18,7 @@ Associado a [Firewall Iptables](https://github.com/Wanderson304/GSI-Gestao-da-Se
 **Outros**
 
 [**Como configurar um firewall usando o firewalld no CentOS 8**](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-using-firewalld-on-centos-8-pt) <br> 
+[**Como gerenciar regras no firewall do CentOS 7**](https://ajuda.rapidcloud.com.br/pt-BR/articles/2531164-como-gerenciar-regras-no-firewall-do-centos-7) <br>
 [**CentOS 8 Desativar Firewall**](https://linuxhint.com/disable-firewall-centos-8/) <br>
 [**How to Stop and Disable Firewall on CentOS 8**](https://linoxide.com/stop-and-disable-firewall-on-centos/) <br>
 [Como configurar um firewall usando o firewalld no CentOS 8](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-using-firewalld-on-centos-8-pt) <br>
