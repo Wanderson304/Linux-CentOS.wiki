@@ -15,4 +15,8 @@
 
 [Como fazer o Hardening do seu servidor Linux](https://www.untanglebrasil.com.br/como-fazer-o-hardening-do-seu-servidor-linux/) <br>
 
+**Outros**
+
+[How to Setup Two-Factor Authentication For SSH In Linux](https://www.tecmint.com/ssh-two-factor-authentication/?fbclid=IwAR18PxLmk0G6bf_UiDQqqcxAAlU6XKXYhJTOXkLhpMVrpslsFE6WI25vQW4) - [[TOP]] <br/>
+
 
