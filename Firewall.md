@@ -31,6 +31,7 @@ Associado a [Firewall Iptables](https://github.com/Wanderson304/GSI-Gestao-da-Se
 [Firewall iptables rules](https://www.ibm.com/docs/en/linux-on-systems?topic=tests-firewall-iptables-rules) <br>
 [Como desativar o SELinux no CentOS 8](https://linuxize.com/post/how-to-disable-selinux-on-centos-8/) <br>
 [“how to allow traffic on port 8080 in centos 7” Code Answer’s](https://www.codegrepper.com/code-examples/shell/how+to+allow+traffic+on+port+8080+in+centos+7) <br>
+[How to Enable SSH on CentOS 8?](https://linuxhint.com/enable-ssh-on-centos-8/) <br>
 
 **Erros**
 
