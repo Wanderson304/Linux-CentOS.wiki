@@ -2,3 +2,4 @@
 
 01 - [Nothing to do](https://qastack.com.br/unix/298110/centos-7-yum-install-not-working) <br>
 02 - [Error: Failed to download metadata for repo ‘appstream’: Cannot prepare internal mirrorlist: No URLs in mirrorlist — Centos 8 Fix](https://yegorshytikov.medium.com/error-failed-to-download-metadata-for-repo-appstream-cannot-prepare-internal-mirrorlist-no-959768e5f8e5#:~:text=Fix%20Failed%20to%20download%20metadata%20for%20repo&text=that's%20means%20CentOS%208%20will,they%20will%20be%20archived%20permanently.&text=Go%20to%20the%20%2Fetc%2Fyum,repos.) <br>
+03 - [Error: Failed to download metadata for repo 'appstream': Cannot prepare internal mirrorlist: No URLs in mirrorlist](https://stackoverflow.com/questions/70963985/error-failed-to-download-metadata-for-repo-appstream-cannot-prepare-internal) <br>
