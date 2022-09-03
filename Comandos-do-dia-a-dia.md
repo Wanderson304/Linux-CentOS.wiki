@@ -78,9 +78,13 @@ Senha de teste: ja5555221 <br>
   Obs: rmdir remove apenas diretórios vazios <br>
 -- rmdir [Nome_do_diretório] <br>
 
+- Remover um diretório vazio <br>
+  -d forçaa remoção
+-- rm -d [diretório]
+
 - Remover um diretório com arquivos <br>
-  -rf força a remoção <br>
--- rm -rf aulax <br>
+  -r força a remoção <br>
+-- rm -r [diretório] <br>
 
 - Cópia um arquivo de um diretório para o diretório atual que que você está <br>
   O caminho /var/log/messages é o local da onde o arquivo será copiado. <br>
