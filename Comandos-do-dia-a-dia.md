@@ -54,7 +54,7 @@ Senha de teste: ja5555221 <br>
 -- Roxo: Arquivos de imagem e vídeos <br>
 -- Laranja: Arquivo de pipi (Executa dois processos) <br>
 
-**Arquivos e Diretórios**
+**Arquivos e Diretórios** <br>
 
 [Saiba mais aqui](https://www.udemy.com/course/terminal-linux-do-zero-ao-gerenciamento-de-redes/learn/lecture/8439240#overview) <br>
 
