@@ -169,6 +169,10 @@ Senha de teste: ja5555221 <br>
 
 [tail](http://www.bosontreinamentos.com.br/linux/comando-tail-mostrar-o-final-de-um-arquivo-de-texto-no-linux/) - Mostrar o final de um arquivo de texto no Linux<br>
 
+**Cmando de busca/consultas** <br>
+
+[Saiba mais](https://www.udemy.com/course/terminal-linux-do-zero-ao-gerenciamento-de-redes/learn/lecture/8439626#overview) <br> 
+
 **Gerênciar Serviços** <br>
 
 - Iniciar serviço [Saiba mais](https://www.hardware.com.br/tutoriais/entendendo-como-linux-funciona/ativando-desativando-servicos.html)<br>
