@@ -56,6 +56,8 @@ Senha de teste: ja5555221 <br>
 
 **Arquivos e Diretórios**
 
+[Saiba mais aqui](https://www.udemy.com/course/terminal-linux-do-zero-ao-gerenciamento-de-redes/learn/lecture/8439240#overview) <br>
+
 - Criar um arquivo <br>
 -- touch [nome_do_arquivo] <br>
 
