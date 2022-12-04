@@ -14,4 +14,9 @@ Pesquisar se uma porta está sendo usada:
 Exibir IP local:
 - ip -br -c a <br>
 
+**Erros**
+
+[Bash: ifconfig: command not found](https://sempreupdate.com.br/ifconfig-command-not-found-como-corrigir-debian-ubuntu-linux-mint/) <br>
+[Bash: IP: command not found](https://stackoverflow.com/questions/42679270/docker-bash-ip-command-not-found) <br>
+
 
