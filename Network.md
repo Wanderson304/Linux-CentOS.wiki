@@ -11,4 +11,7 @@
 Pesquisar se uma porta está sendo usada:
 - netstat -an | grep [[ [numero da porta] ]]  // vai retornar os IPs ou serviço que estão usando a porta <br>
 
+Exibir IP local:
+- ip -br -c a <br>
+
 
