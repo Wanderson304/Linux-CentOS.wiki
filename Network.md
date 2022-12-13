@@ -5,6 +5,7 @@
 **Outros**
 
 [How to Restart Network Service on CentOS 8 or RHEL 8](https://tecadmin.net/restart-network-service-on-centos8/) <br>
+[TROUBLESHOOTING DE REDES: Resolvendo um problema REAL](https://www.youtube.com/watch?v=vPHPR86uobM) <br>
 
 **Comandos**
 
