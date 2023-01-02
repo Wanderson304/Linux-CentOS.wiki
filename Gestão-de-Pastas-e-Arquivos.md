@@ -7,4 +7,4 @@
 
 **Outros**
 
-[????]() <br>
+[Como Usar o Comando SCP para Transferir Arquivos no Linux](https://www.hostinger.com.br/tutoriais/usar-comando-scp-linux-para-transferir-arquivos) <br>
