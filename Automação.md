@@ -2,7 +2,7 @@
 
 [?????]() <br>
 
-Associado a [Shell-Script](https://github.com/Wanderson304/Shell-Script/wiki/1.0-Treinamentos) <br>
+Associado a [Shell-Script/Automação](https://github.com/Wanderson304/Shell-Script/wiki/Automa%C3%A7%C3%A3o) <br>
 
 **Outros**
 
