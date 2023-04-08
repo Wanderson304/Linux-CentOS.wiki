@@ -9,3 +9,8 @@
 **Outros**
 
 [Como Usar o Comando SCP para Transferir Arquivos no Linux](https://www.hostinger.com.br/tutoriais/usar-comando-scp-linux-para-transferir-arquivos) <br>
+
+**Comandos**
+
+- Forçar a exclusão de pasta e não perguntar: <br>
+rmdir [diretório] <br>
