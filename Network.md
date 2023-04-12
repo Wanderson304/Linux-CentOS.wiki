@@ -20,4 +20,6 @@ Exibir IP local:
 [Bash: ifconfig: command not found](https://sempreupdate.com.br/ifconfig-command-not-found-como-corrigir-debian-ubuntu-linux-mint/) <br>
 [Bash: IP: command not found](https://stackoverflow.com/questions/42679270/docker-bash-ip-command-not-found) <br>
 
+**Outros**
 
+[8 Netcat (nc) Command with Examples](https://www.tecmint.com/netcat-nc-command-examples/?fbclid=IwAR3kdAZGosO7LhYy_8CeZAGPttx0kJAzY1Z843KuFNEDHSPiYv9Ce96a2b8) - Utilitário para validação de porta e trafego de rede
