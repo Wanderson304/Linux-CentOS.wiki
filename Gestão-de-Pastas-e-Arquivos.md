@@ -2,6 +2,7 @@
 
 [Renomeando, movendo e copiando arquivo](https://www.udemy.com/course/terminal-linux-do-zero-ao-gerenciamento-de-redes/learn/lecture/8439240#overview) <br>
 [Busca recursiva de arquivos e por textos em arquivos](https://www.udemy.com/course/terminal-linux-do-zero-ao-gerenciamento-de-redes/learn/lecture/8439626#overview) <br>
+[Procurando arquivos no Linux](https://www.alura.com.br/artigos/procurando-arquivos-no-linux?utm_term=&utm_campaign=%5BSearch%5D+%5BPerformance%5D+-+Dynamic+Search+Ads+-+Artigos+e+Conte%C3%BAdos&utm_source=adwords&utm_medium=ppc&hsa_acc=7964138385&hsa_cam=11384329873&hsa_grp=111087461203&hsa_ad=645853715422&hsa_src=g&hsa_tgt=aud-456779235794:dsa-843358956400&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=1&gclid=CjwKCAiAxreqBhAxEiwAfGfndGC-uT_d0jKahVcYUA9814-QCInlZTTeSBRmnGYBbDZ_ELm0p51MBhoCV6kQAvD_BwE) - [[TOP]]<br>
 [Remover todos os arquivos de uma pasta](https://www.vivaolinux.com.br/topico/Linux-Basico/Apagar-todos-os-aquivos-de-um-diretorio) <br>
 [Como Deletar Arquivo Linux Com Comando rmdir](https://www.hostinger.com.br/tutoriais/como-deletar-arquivo-linux) <br>
 [[Tutorial Linux] Terminal: Removendo arquivos e diretórios](https://dev.to/womakerscode/tutorial-linux-terminal-removendo-arquivos-e-diretorios-2aep) <br>
