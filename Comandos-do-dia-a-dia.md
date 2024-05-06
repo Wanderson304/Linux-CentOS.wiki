@@ -97,6 +97,18 @@ Senha de teste: ja5555221 <br>
   O paramento -r indica que os subdiretórios serão copiados. <br>
 -- cd -r [/usr/share/doc/] . <br>
 
+- Listar os arquivos e diretórios na ordem crescente<br>
+-- ls
+
+- Listar os arquivos e diretórios na ordem crescente <br>
+-- ls -a   <br>
+
+- Listar os arquivos, diretórios e permissionamento na ordem crescente <br>
+-- ls -a -ls <br>
+
+Listar os arquivos e diretórios na ordem decrescente <br>
+-- ls -ltr  <br>
+
 **Mover arquivos**
 
 - Mover uma pasta para o diretório atual<br>
