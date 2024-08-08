@@ -9,6 +9,7 @@
 [Procurando arquivos no Linux](https://www.alura.com.br/artigos/procurando-arquivos-no-linux?utm_term=&utm_campaign=%5BSearch%5D+%5BPerformance%5D+-+Dynamic+Search+Ads+-+Artigos+e+Conte%C3%BAdos&utm_source=adwords&utm_medium=ppc&hsa_acc=7964138385&hsa_cam=11384329873&hsa_grp=111087461203&hsa_ad=645853715422&hsa_src=g&hsa_tgt=aud-456779235794:dsa-843358956400&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=1&gclid=CjwKCAiAxreqBhAxEiwAfGfndGC-uT_d0jKahVcYUA9814-QCInlZTTeSBRmnGYBbDZ_ELm0p51MBhoCV6kQAvD_BwE) - [[TOP]]<br>
 [How to Search Files by Name or Extension Using find Command](https://www.tecmint.com/find-files-by-extension-in-linux/?fbclid=IwY2xjawEhAAFleHRuA2FlbQIxMQABHagHJqMSN6BNmzWUKydLliuQGyHez2mltQBVJ8yD4EGCUczQ7AajqCqd6A_aem_lpCfHoOAYdQyyiFWS4RCwA) - [[TOP]]<br> 
 
+[Como Remover Diretório no Linux: Um Guia Passo a Passo](https://ehgomes.com.br/linux/como-remover-diretorio-no-linux-um-guia-passo-a-passo/) <br>
 [Remover todos os arquivos de uma pasta](https://www.vivaolinux.com.br/topico/Linux-Basico/Apagar-todos-os-aquivos-de-um-diretorio) <br>
 [Como Deletar Arquivo Linux Com Comando rmdir](https://www.hostinger.com.br/tutoriais/como-deletar-arquivo-linux) <br>
 [[Tutorial Linux] Terminal: Removendo arquivos e diretórios](https://dev.to/womakerscode/tutorial-linux-terminal-removendo-arquivos-e-diretorios-2aep) <br>
