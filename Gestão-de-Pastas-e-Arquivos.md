@@ -14,6 +14,12 @@
 [Como Deletar Arquivo Linux Com Comando rmdir](https://www.hostinger.com.br/tutoriais/como-deletar-arquivo-linux) <br>
 [[Tutorial Linux] Terminal: Removendo arquivos e diretórios](https://dev.to/womakerscode/tutorial-linux-terminal-removendo-arquivos-e-diretorios-2aep) <br>
 
+**Compactação de arquivos** 
+
+[Comprimir arquivos com gzip e bzip2 no Linux](https://www.youtube.com/watch?v=5VQzRK0ljMs) <br>
+[TAR, GZIP E GUNZIP, COMPACTANDO E DESCOMPACTANDO ARQUIVOS NO LINUX](https://www.youtube.com/watch?v=sI4lu88SejY) <br>
+[Bzip2](https://guialinux.uniriotec.br/bzip2/) <br>
+
 **Outros**
 
 [Como Usar o Comando SCP para Transferir Arquivos no Linux](https://www.hostinger.com.br/tutoriais/usar-comando-scp-linux-para-transferir-arquivos) <br>
