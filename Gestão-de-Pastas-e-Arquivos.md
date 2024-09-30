@@ -16,6 +16,7 @@
 
 **Compactação de arquivos** 
 
+[Comprimir arquivos com gzip2](https://www.udemy.com/course/terminal-linux-do-zero-ao-gerenciamento-de-redes/learn/lecture/8467080?start=525#overview) <br>
 [Comprimir arquivos com gzip e bzip2 no Linux](https://www.youtube.com/watch?v=5VQzRK0ljMs) <br>
 [TAR, GZIP E GUNZIP, COMPACTANDO E DESCOMPACTANDO ARQUIVOS NO LINUX](https://www.youtube.com/watch?v=sI4lu88SejY) <br>
 [Bzip2](https://guialinux.uniriotec.br/bzip2/) <br>
