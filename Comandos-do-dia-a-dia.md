@@ -177,6 +177,13 @@ Listar os arquivos e diretórios na ordem decrescente <br>
 - Verificar se uma aplicação está instalada <br>
 -- rpm -qa | grep ssh <br>
 
+- Forçar a exclusão de pasta e não perguntar: rmdir [diretório] <br>
+- Vizualizar arquivo: cat [nome_do_arquivo] <br>
+- Enviar a saída do cat para um novo arquivo: cat arquivo.txt > novo_arquivo.txt <br>
+- Renomear arquivo: mv arquivo.txt novo_nome.txt <br>
+- Listar todos os arquivos e pastas de uma pasta, incluindo ocultos: ls -al <br>
+
+
 **COMANDOS DE ADMINISTRAÇÃO** <br>
 
 [tail](http://www.bosontreinamentos.com.br/linux/comando-tail-mostrar-o-final-de-um-arquivo-de-texto-no-linux/) - Mostrar o final de um arquivo de texto no Linux<br>
