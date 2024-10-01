@@ -30,8 +30,5 @@
 - Forçar a exclusão de pasta e não perguntar: <br>
 rmdir [diretório] <br>
 
-- Vizualizar arquivo: cat [nome_do_arquivo] <br>
-- Enviar a saída do cat para um novo arquivo: cat arquivo.txt > novo_arquivo.txt <br>
-- Renomear arquivo: mv arquivo.txt novo_nome.txt <br>
-- Listar todos os arquivos e pastas de uma pasta, incluindo ocultos: ls -al <br>
+
 
