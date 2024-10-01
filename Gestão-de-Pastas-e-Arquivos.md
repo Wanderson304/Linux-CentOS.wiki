@@ -27,8 +27,5 @@
 
 **Comandos**
 
-- Forçar a exclusão de pasta e não perguntar: <br>
-rmdir [diretório] <br>
-
-
+[????]() <br>
 
