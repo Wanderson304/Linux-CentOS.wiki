@@ -14,6 +14,9 @@
 [Como Deletar Arquivo Linux Com Comando rmdir](https://www.hostinger.com.br/tutoriais/como-deletar-arquivo-linux) <br>
 [[Tutorial Linux] Terminal: Removendo arquivos e diretórios](https://dev.to/womakerscode/tutorial-linux-terminal-removendo-arquivos-e-diretorios-2aep) <br>
 
+[Como Usar o Comando Grep no Linux](https://www.hostinger.com.br/tutoriais/comando-grep-linux) <br>
+[grep – Encontre trechos de código no terminal do Linux](https://tecnoblog.net/responde/grep-tutorial-linux-codigo/) <br>
+
 **Compactação de arquivos** 
 
 [Comprimir arquivos com gzip2](https://www.udemy.com/course/terminal-linux-do-zero-ao-gerenciamento-de-redes/learn/lecture/8467080?start=525#overview) <br>
