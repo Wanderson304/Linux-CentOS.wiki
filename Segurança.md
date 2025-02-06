@@ -17,6 +17,7 @@
 
 **Outros**
 
+[Configurar e proteger SSH no CentOS, Rocky e AlmaLinux 7, 8 e 9](https://serverastra.com/docs/Tutorials/Set-Up-and-Secure-SSH-on-CentOS%2C-Rocky%2C-and-AlmaLinux-7%2C-8%2C-and-9) <br>
 [How to Setup Two-Factor Authentication For SSH In Linux](https://www.tecmint.com/ssh-two-factor-authentication/?fbclid=IwAR18PxLmk0G6bf_UiDQqqcxAAlU6XKXYhJTOXkLhpMVrpslsFE6WI25vQW4) - [[TOP]] <br/>
 
 
