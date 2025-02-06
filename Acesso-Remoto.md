@@ -25,3 +25,6 @@ icacls.exe $path /reset <br>
 icacls.exe $path /GRANT:R "$($env:USERNAME):(R)" <br>
 - Disable inheritance and remove inherited permissions <br>
 icacls.exe $path /inheritance:r <br>
+
+Debugar tentativa de ssh:
+- ssh -vvv user@seu_ip - [[Esse comando mostra varios erros]] 
