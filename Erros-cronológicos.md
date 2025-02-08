@@ -5,3 +5,8 @@
 02.1 - [Error: Failed to download metadata for repo 'appstream': Cannot prepare internal mirrorlist: No URLs in mirrorlist](https://stackoverflow.com/questions/70963985/error-failed-to-download-metadata-for-repo-appstream-cannot-prepare-internal) - [[TOP]]<br>
 03 - [Error: Failed to download metadata for repo 'appstream': Cannot prepare internal mirrorlist: No URLs in mirrorlist](https://stackoverflow.com/questions/70963985/error-failed-to-download-metadata-for-repo-appstream-cannot-prepare-internal) <br>
 04 - [Config error: [Errno 17] File exists: '/var/log': '/var/log']() - [[ Apenas apague a pasta var ]] <br>
+05 - [Errors during downloading metadata for repository 'docker-ce-stable']() <br>
+ - Navegue até cd /etc/yum.repos.d/
+ - Abra o arquivo docker-ce.repo
+ - Localize o repositório do bloco do Docker [docker-ce-stable]
+ - Na linha o temos enabled=1 mude para enabled=0
