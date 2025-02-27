@@ -4,6 +4,7 @@ Associado a Linux-Red-Hat [Firewall](https://github.com/Wanderson304/Linux-Red-H
 
 **Formação**
 
+0 - [Entendendo como um Firewall Linux funciona](https://www.youtube.com/watch?v=ZSyBtDnkldc) - [[TOP]] <br>
 1 - [ Firewall com Linux - Netfilter](https://www.youtube.com/watch?v=KphArL-8RjA&t=8s) <br>
 2 - [DICAS SOBRE COMO USAR O FIREWALLD NO CENTOS 7](https://www.youtube.com/watch?v=rRLXM3eOrrQ) <br>
 3 - [IPTABLES no Linux Ubuntu Debian para Firewall e Redirecionamento de portas - Aula teórica Parte 1](https://www.youtube.com/watch?v=Yee2INb9hlw) <br>
