@@ -81,8 +81,10 @@ Senha de teste: ja5555221 <br>
 -- rmdir [Nome_do_diretório] <br>
 
 - Remover um diretório vazio <br>
-  -d forçaa remoção
--- rm -d [diretório]
+  -d força a remoção <br>
+-- rm -d [diretório] <br>
+-- ou  
+-- rm -rf [diretório]
 
 - Remover um diretório com arquivos <br>
   -r força a remoção <br>
