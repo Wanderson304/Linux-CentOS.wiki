@@ -19,7 +19,7 @@ ou <br>
 - ll 
 
 Exibir informações de permissão de um script especifico <br>
-ls -l Nome_do_arquivo
+- ls -l Nome_do_arquivo
 
 
 ========================================================================================= <br>
