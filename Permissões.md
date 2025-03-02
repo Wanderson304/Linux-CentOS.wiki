@@ -18,6 +18,10 @@ Exibir as permissões dos arquivos dentro de uma pasta/diretório <br>
 ou <br>
 - ll 
 
+Exibir informações de permissão de um script especifico <br>
+ls -l Nome_do_arquivo
+
+
 ========================================================================================= <br>
 
 ![image](https://github.com/user-attachments/assets/590f2242-8f55-4e3c-9643-a326a5333f13) <br>
