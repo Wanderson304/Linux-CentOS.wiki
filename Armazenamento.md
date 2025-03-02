@@ -1,3 +1,18 @@
 **Armazenamento**
 
 [Linux Storage](https://www.udemy.com/course/linux-storage/) <br>
+[Gerenciamento de disco e volume group no Linux](https://roxpartner.com/gerenciamento-de-disco-e-volume-group/) <br>
+[CentOS Linux 8, finalmente!](https://medium.com/techrebels/centos-linux-8-e40bfb7ca3b6) <br>
+[Como verificar o uso de espaço em disco no Linux](https://www.hostinger.com.br/tutoriais/como-verificar-o-uso-de-espaco-em-disco-no-linux) <br>
+[Learning Linux Part 9 – Disk and File System Management in Linux](https://nerdexpert.com.br/aprendendo-linux-parte-9/) <br>
+
+**Outros** 
+
+[????]() <br>
+[????]() <br>
+
+**Comandos**
+
+[????]() <br>
+[????]() <br>
+
