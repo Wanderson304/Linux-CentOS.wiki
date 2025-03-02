@@ -15,3 +15,7 @@
 Exibir as permissões dos arquivos dentro de uma pasta <br>
 - ls -l
 
+
+![image](https://github.com/user-attachments/assets/590f2242-8f55-4e3c-9643-a326a5333f13) <br>
+Fonte: [Ehgomes](https://ehgomes.com.br/linux/permissoes-linux-chmod-para-controle-de-acesso-a-arquivos/) <br>
+
