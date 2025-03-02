@@ -14,7 +14,9 @@
 **Comandos**
 
 Exibir as permissões dos arquivos dentro de uma pasta/diretório <br>
-- ls -l
+- ls -l <br>
+ou <br>
+- ll 
 
 ========================================================================================= <br>
 
