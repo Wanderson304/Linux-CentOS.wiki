@@ -1,0 +1,14 @@
+**Processos**
+
+[????]() <br>
+[????]() <br>
+
+**Serviços**
+
+[????]() <br>
+[????]() <br>
+
+**Comandos**
+
+Exibir todos os processos em execução
+- ps -ef
