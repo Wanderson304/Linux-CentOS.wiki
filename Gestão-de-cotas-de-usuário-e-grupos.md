@@ -15,3 +15,7 @@
 
 [Shadow, grupos e paspwd](https://www.udemy.com/course/terminal-linux-do-zero-ao-gerenciamento-de-redes/learn/lecture/8469892#overview) <br>
 [????]() <br>
+
+**Comandos** 
+
+[Matar todos os processos de um usuário](https://www.udemy.com/course/terminal-linux-do-zero-ao-gerenciamento-de-redes/learn/lecture/8471492#overview)  <br>
