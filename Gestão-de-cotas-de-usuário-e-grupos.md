@@ -19,6 +19,6 @@
 
 **Comandos** 
 
-Matar a sessão de um usuário <br>
-- ps -ef
+Matar a sessão de um usuário especifico<br>
+- pk -u Nome_do_usuario <br>
 
