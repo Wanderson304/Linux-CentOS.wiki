@@ -38,4 +38,10 @@ Localizar um arquivo usando o nome ou parte do nome
 - /tem/ pode ser qualquer outro caminho <br>
 ls /tmp/ | grep nmap
 
+Localizar uma extensão de arquivo 
+- listar qualquer coisa no caminho /tmp/ que que a extensão seja .tar <br>
+- ls pode ser substituído por qualquer outro comando <br>
+- /tem/ pode ser qualquer outro caminho <br>
+ls /tmp/ | grep .tar
+
 
