@@ -32,5 +32,10 @@
 
 **Comandos**
 
-[????]() <br>
+Localizar um arquivo usando o nome ou parte do nome 
+- listar qualquer coisa no caminho /tmp/ que que contem com nmap <br>
+- ls pode ser substituído por qualquer outro comando <br>
+- /tem/ pode ser qualquer outro caminho <br>
+[[ls /tmp/ | grep nmap]]
+
 
