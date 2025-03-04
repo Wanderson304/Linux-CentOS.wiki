@@ -5,6 +5,8 @@
 [Renomeando, movendo e copiando arquivo Parte 1](https://www.udemy.com/course/terminal-linux-do-zero-ao-gerenciamento-de-redes/learn/lecture/8439240#overview) - [[TOP]] <br>
 [Renomeando, movendo e copiando arquivo Parte 2](https://recoverit.wondershare.com.br/file-recovery/rmdir-directory-not-empty.html) - [[TOP]] <br>
 [Como Renomear Arquivos no Linux](https://encurtador.com.br/sDI0M) <br>
+
+[Como remover diretório não vazios](https://recoverit.wondershare.com.br/file-recovery/rmdir-directory-not-empty.html?gad_source=1&gclid=CjwKCAiA5pq-BhBuEiwAvkzVZTnsDOafLfvCx_zcD4eBKhuWPrr7mwG5lnTcpe8E-N-_ZeqyaQqUdxoCbZ8QAvD_BwE) <br>  
 [[Dúvida] Comando rmdir , rm -rf e rm-r](https://cursos.alura.com.br/forum/topico-duvida-comando-rmdir-rm-rf-e-rm-r-344305#:~:text=O%20comando%20rmdir%20%C3%A9%20usado,voc%C3%AA%20v%C3%AA%20apenas%20os%20diret%C3%B3rios%20.) - [[TOP]] <br>
 
 [Busca recursiva de arquivos e por textos em arquivos](https://www.udemy.com/course/terminal-linux-do-zero-ao-gerenciamento-de-redes/learn/lecture/8439626#overview) <br>
