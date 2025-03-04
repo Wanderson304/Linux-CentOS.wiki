@@ -3,8 +3,13 @@
 [????]() <br>
 [????]() <br>
 
+Listar todos os programas instalados 
+- rpm -qa
 
-**Pacotes **
+Pesquisar por algum programa instalado
+- rpm -qa | grep [Nome ou parte do nome de um programa]
+
+**Pacotes**
 
 [Como verificar e listar pacotes instalados no CentOS Linux](https://www.cyberciti.biz/faq/check-list-installed-packages-in-centos-linux/)  <br>
 [????]() <br>
