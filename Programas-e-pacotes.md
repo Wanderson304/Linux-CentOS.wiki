@@ -6,7 +6,7 @@
 
 **Pacotes **
 
-[????]() <br>
+[Como verificar e listar pacotes instalados no CentOS Linux](https://www.cyberciti.biz/faq/check-list-installed-packages-in-centos-linux/)  <br>
 [????]() <br>
 
 **Outros**
