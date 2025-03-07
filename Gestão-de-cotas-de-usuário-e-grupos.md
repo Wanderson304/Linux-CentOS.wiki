@@ -11,6 +11,7 @@
 [Como criar um novo usuário com sudo no Ubuntu 18.04 [Guia de Início Rápido]](https://www.digitalocean.com/community/tutorials/how-to-create-a-new-sudo-enabled-user-on-ubuntu-18-04-quickstart-pt) [[TOP]] <br>
 [Como Alterar Senha no Linux](https://www.hostinger.com.br/tutoriais/como-alterar-senha-linux) <br>
 [Matar todos os processos de um usuário](https://www.udemy.com/course/terminal-linux-do-zero-ao-gerenciamento-de-redes/learn/lecture/8471492#overview)  <br>
+[Gerenciamento de Usuários](https://www.youtube.com/watch?v=j4OBPfL0yPw) - [[Maratonar]]<br>
 
 **Grupos**
 
