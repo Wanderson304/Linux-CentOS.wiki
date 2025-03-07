@@ -46,4 +46,10 @@ Localizar uma extensão de arquivo
 - /tem/ pode ser qualquer outro caminho <br>
 ls /tmp/ | grep .tar
 
+Listar todos os arquivos e suas permissões 
+- Lista todos os arquivos do diretório atual e as permissões  <br>
+ls -al
+
+
+
 
