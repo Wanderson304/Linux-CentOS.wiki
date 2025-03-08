@@ -19,6 +19,9 @@ Listar disco SDA
 Listar disco SDB
 - ls /dev/sda*
 
+Exibir estrutura dos discos e suas partições, em forma de tree
+- lsblk
+
 
 
 
