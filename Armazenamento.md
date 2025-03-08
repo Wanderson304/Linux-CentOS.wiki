@@ -22,6 +22,9 @@ Listar disco SDB
 Exibir estrutura dos discos e suas partições, em forma de tree
 - lsblk
 
+Listar detalhes dos discos<br>
+- fdisk -l /dev/sda
+
 
 
 
