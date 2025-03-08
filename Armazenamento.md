@@ -8,8 +8,9 @@
 
 **Outros** 
 
-[????]() <br>
-[????]() <br>
+[10 comandos fdisk para gerenciar partições de disco Linux](https://www.tecmint.com/fdisk-commands-to-manage-linux-disk-partitions/#google_vignette) <br>
+[Fdisk guia](https://guialinux.uniriotec.br/fdisk/) <br>
+[Comando fdisk no Linux com exemplos](https://www.geeksforgeeks.org/fdisk-command-in-linux-with-examples/) <br>
 
 **Comandos**
 
@@ -22,7 +23,7 @@ Listar disco SDB
 Exibir estrutura dos discos e suas partições, em forma de tree
 - lsblk
 
-Listar detalhes dos discos 
+Listar partições  de um  disco 
 - fdisk -l /dev/sda
 
 Acessar Shell do fdisk <br>
