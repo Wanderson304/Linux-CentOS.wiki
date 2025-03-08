@@ -25,6 +25,11 @@ Exibir estrutura dos discos e suas partições, em forma de tree
 Listar detalhes dos discos<br>
 - fdisk -l /dev/sda
 
+Acessar Shell do fdisk
+[[Será aberto um console para trabalhar com discos]]
+- fdisk /dev/sda
+
+
 
 
 
