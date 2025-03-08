@@ -6,7 +6,7 @@
 Listar todos os programas instalados 
 - rpm -qa
 
-Pesquisar por algum programa instalado
+Pesquisar por algum programa ou pacote instalado
 - rpm -qa | grep [Nome ou parte do nome de um programa]
 
 **Pacotes**
