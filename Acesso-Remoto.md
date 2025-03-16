@@ -31,5 +31,5 @@ icacls.exe $path /inheritance:r <br>
 Debugar tentativa de ssh:
 - ssh -vvv user@seu_ip - [[Esse comando mostra varios erros]] 
 
-Logs de erros d esessão:
+Logs de erros de sessão:
 - nano /var/log/secure
