@@ -10,8 +10,12 @@
 
 **Comandos**
 
-Pesquisar se uma porta está sendo usada:
-- netstat -an | grep [[ [numero da porta] ]]  // vai retornar os IPs ou serviço que estão usando a porta <br>
+Pesquisar se uma porta está sendo usada: <br>
+- netstat -an | grep [[ [numero da porta] ]]  <br>
+
+Retornar os IPs, serviços e usuarios conectados que estão usando a porta <br>
+Ótimo para validar quem está usando a porta <br>
+- lsof -i -P -n | grep LISTEN <br>
 
 Exibir IP local:
 - ip -br -c a <br>
