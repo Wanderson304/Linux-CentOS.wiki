@@ -2,10 +2,11 @@
 
 [Doc Network CentOS](https://docs.centos.org/en-US/centos/install-guide/NetworkSpoke-x86/) <br>
 
-**Outros**
-
 [How to Restart Network Service on CentOS 8 or RHEL 8](https://tecadmin.net/restart-network-service-on-centos8/) <br>
 [TROUBLESHOOTING DE REDES: Resolvendo um problema REAL](https://www.youtube.com/watch?v=vPHPR86uobM) <br>
+[10 Ferramentas indispensáveis para administrar sua rede local](https://www.linuxdescomplicado.com.br/2013/01/10-ferramentas-indispensaveis-para.html) <br>
+[Monitorando interface de REDE com tcpdump](https://www.youtube.com/watch?v=fbQ50zst47w) <br>
+[Como Verificar o Endereço de IP no Linux](https://pt.wikihow.com/Verificar-o-Endere%C3%A7o-de-IP-no-Linux) - [[TOP]]
 
 **Comandos**
 
