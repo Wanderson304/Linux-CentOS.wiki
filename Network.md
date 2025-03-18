@@ -20,6 +20,9 @@ Retornar os IPs, serviços e usuarios conectados que estão usando a porta <br>
 Exibir IP local:
 - ip -br -c a <br>
 
+Testar uma porta especifica
+- nc -l porta <br>
+
 **Erros**
 
 [Bash: ifconfig: command not found](https://sempreupdate.com.br/ifconfig-command-not-found-como-corrigir-debian-ubuntu-linux-mint/) <br>
