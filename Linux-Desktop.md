@@ -10,6 +10,7 @@ Associado a [Zorin OS](https://github.com/Wanderson304/Linux-Zorin-OS-Inteface-/
 [Instalando uma INTERFACE GRÁFICA no Linux CentOS 7](https://mateusmuller.me/2018/09/11/instalando-uma-interface-grafica-no-linux-centos-7/) <br>
 [How To Install GNOME GUI on Rocky Linux 8 / CentOS 8 / RHEL 8](https://www.itzgeek.com/how-tos/linux/centos-how-tos/how-to-install-gnome-gui-on-rhel-8.html) <br>
 [Como instalar ambientes de desktop no CentOS](https://qastack.com.br/unix/181503/how-to-install-desktop-environments-on-centos-7) <br>
+[Desativar interface gráfica no Centos 7](https://blogdogrizolli.wordpress.com/2018/12/01/remover-interface-grafica-no-centos-7/) - [[TOP]] <br>
 
 **Interfaces Gráficas**
 
