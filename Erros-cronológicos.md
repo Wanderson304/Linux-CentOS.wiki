@@ -10,3 +10,5 @@
  - Abra o arquivo docker-ce.repo
  - Localize o repositório do bloco do Docker [docker-ce-stable]
  - Na linha o temos enabled=1 mude para enabled=0
+
+06 - [Erro: yum install httpie - not working?](https://github.com/httpie/cli/issues/851) <br>
