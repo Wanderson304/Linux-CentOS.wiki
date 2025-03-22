@@ -11,4 +11,4 @@
  - Localize o repositório do bloco do Docker [docker-ce-stable]
  - Na linha o temos enabled=1 mude para enabled=0
 
-06 - [Erro: yum install httpie - not working?](https://github.com/httpie/cli/issues/851) <br>
+06 - [Erro: yum install httpie - not working?](https://www.reddit.com/r/RockyLinux/comments/ud3o0a/dnf_install_unable_to_find_a_match_while_package/?tl=pt-br) <br>
