@@ -8,3 +8,6 @@
 
 Veridficar versão do Linux: <br>
 - cat /etc/centos-release
+
+Setar Hostname do servidor <br>
+- hostnamectl set-hostname novo_nome
