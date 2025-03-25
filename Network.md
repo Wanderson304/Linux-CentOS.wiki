@@ -17,8 +17,13 @@ Retornar os IPs, serviços e usuarios conectados que estão usando a porta <br>
 Ótimo para validar quem está usando a porta <br>
 - lsof -i -P -n | grep LISTEN <br>
 
-Exibir IP local:
+Exibir IP da placa de rede - resumido: <br>
+[[Retorna os IPs das placas de rede]]
 - ip -br -c a <br>
+
+Exibir IP da placa de rede - com detalhes: <br>
+[[Retorna os IPs das placas de redeb e outras informações]]
+- ip a<br>
 
 Testar uma porta especifica
 - nc -l porta <br>
