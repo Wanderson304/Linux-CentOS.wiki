@@ -8,6 +8,7 @@
 [Monitorando interface de REDE com tcpdump](https://www.youtube.com/watch?v=fbQ50zst47w) <br>
 [Como Verificar o Endereço de IP no Linux](https://pt.wikihow.com/Verificar-o-Endere%C3%A7o-de-IP-no-Linux) - [[TOP]] <br>
 [How to Configure CentOS and Rocky Linux Network Settings](https://phoenixnap.com/kb/configure-centos-network-settings) - [[TOP]] <br>
+[How Do I Find Out My Linux Gateway / Router IP Address?](https://www.cyberciti.biz/faq/how-to-find-gateway-ip-address/) - [[TOP]] <br>
 
 **Comandos**
 
