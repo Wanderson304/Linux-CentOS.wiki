@@ -4,6 +4,7 @@
 Associado a [Gestão de Pastas e Arquivos](https://github.com/Wanderson304/Linux-CentOS/wiki/Gest%C3%A3o-de-Pastas-e-Arquivos) <br>
 
 [Lista de comandos essenciais do Linux](https://www.linkedin.com/posts/neelcshah_devops-cloud-nsd-activity-7308189940104814593-_5zV?utm_source=share&utm_medium=member_desktop&rcm=ACoAABqKUYEBO8NPZt0ea8wSQhKXlrVQhQ5Qf-o) <br>
+[????]() <br>
 
 **Obs:**<br>
 
