@@ -33,3 +33,9 @@ Debugar tentativa de ssh:
 
 Logs de erros de sessão:
 - nano /var/log/secure
+
+**Geração de chave SSH**
+
+[Como configurar as chaves SSH no CentOS](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys-on-centos7-pt) <br>
+[How to set up SSH keys: Effective key management for secure remote connections](https://www.hostinger.com/tutorials/ssh/how-to-set-up-ssh-keys?utm_campaign=Generic-Tutorials-DSA|NT:Se|LO:BR-EN&utm_medium=ppc&gad_source=1&gclid=Cj0KCQjw16O_BhDNARIsAC3i2GDY_7M58gv-KniVuAhJe7IgGr-qhCptXwd5Nh4uzxY_z8cydgfv-BcaAjdsEALw_wcB) <br>
+[Viewing SSH Public Key Using the ‘cat’ Command](https://www.webhosting.uk.com/kb/how-to-view-your-ssh-public-key-on-linux/) <br>
