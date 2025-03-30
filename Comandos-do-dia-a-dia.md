@@ -1,7 +1,7 @@
 
 **Comandos do dia a dia** 
 
-Senha de teste: ja5555221 <br>
+Associado a [Gestão de Pastas e Arquivos](https://github.com/Wanderson304/Linux-CentOS/wiki/Gest%C3%A3o-de-Pastas-e-Arquivos) <br>
 
 **Obs:**<br>
 
