@@ -1,7 +1,6 @@
 **Acesso Remoto**
 
-
-**Treinamentos**
+Associado a [GSI Gestao  da Seguranca da Informacao/SSH](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/SSH) <br>
 
 1 - [Curso GNU Linux - Aula 27 - Processos](https://www.youtube.com/watch?v=tYpd8y-6N-U&list=PLuf64C8sPVT9L452PqdyYCNslctvCMs_n&index=27) <br>
 2 - [Curso GNU Linux - Aula 28 - Processos](https://www.youtube.com/watch?v=j11Gb0S41JA&list=PLuf64C8sPVT9L452PqdyYCNslctvCMs_n&index=28) <br>
