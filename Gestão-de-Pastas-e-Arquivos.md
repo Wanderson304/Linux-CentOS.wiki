@@ -1,5 +1,7 @@
 **Gestão de Pastas e Arquivos**
 
+Associado a [Comandos do dia a dia](https://github.com/Wanderson304/Linux-CentOS/wiki/Comandos-do-dia-a-dia) <br>
+
 [Como remover todos os arquivos em um diretório no Linux](https://recoverit.wondershare.com.br/file-recovery/remove-all-files-directory-linux.html?gad_source=1&gclid=Cj0KCQiAjMKqBhCgARIsAPDgWlxZ5gunNzX53tK5fEzUaLrzxFqpneJmXZviOvjQNTRBmQ1_YOcEv1QaAuc5EALw_wcB) <br>
 [Comando rm no Linux (remover arquivos) [Guia Básico]](https://www.certificacaolinux.com.br/comando-linux-rm/) - [[TOP]] <br>
 [Renomeando, movendo e copiando arquivo Parte 1](https://www.udemy.com/course/terminal-linux-do-zero-ao-gerenciamento-de-redes/learn/lecture/8439240#overview) - [[TOP]] <br>
