@@ -3,6 +3,7 @@
 
 Associado a [Gestão de Pastas e Arquivos](https://github.com/Wanderson304/Linux-CentOS/wiki/Gest%C3%A3o-de-Pastas-e-Arquivos) <br>
 
+[Como usar o comando wget do Linux](https://www.hostgator.com.br/blog/como-usar-o-comando-wget-do-linux/?gad_source=1&gbraid=0AAAAAD5rgDYT6kjJWH7529GOzi_KI6aQX&gclid=CjwKCAjw-qi_BhBxEiwAkxvbkEduuy-DPXE-kWHMD77Wuw7hqryOQMbryI_f4k9seHjNijp-dQ4kWRoC8f8QAvD_BwE) <br>
 [Lista de comandos essenciais do Linux](https://www.linkedin.com/posts/neelcshah_devops-cloud-nsd-activity-7308189940104814593-_5zV?utm_source=share&utm_medium=member_desktop&rcm=ACoAABqKUYEBO8NPZt0ea8wSQhKXlrVQhQ5Qf-o) <br>
 [????]() <br>
 
