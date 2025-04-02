@@ -8,6 +8,7 @@ Associado a [Gestão de Pastas e Arquivos](https://github.com/Wanderson304/Linux
 [grep – Encontre trechos de código no terminal do Linux](https://tecnoblog.net/responde/grep-tutorial-linux-codigo/) <br>
 [Comando grep no Linux (filtra dados) [Guia Básico]](https://www.certificacaolinux.com.br/comando-linux-grep/) <br>
 [Dominando o comando Grep no Linux/Unix: Um tutorial para iniciantes](https://www.digitalocean.com/community/tutorials/grep-command-in-linux-unix) <br>
+[Como usar o comando grep no Linux (com exemplos)](https://www.hostinger.com.br/tutoriais/comando-grep-linux) <br>
 
 **Obs:**<br>
 
