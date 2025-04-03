@@ -16,7 +16,7 @@ Associado a Linux-Red-Hat [Firewall](https://github.com/Wanderson304/Linux-Red-H
 6.2 - [Comandos básicos Gnu/linux RedHat 7-Firewalld](https://www.youtube.com/watch?v=jq0oyA6hi7Q) <br>
 6.3 - [CentOS: Configurar Firewall con Shorewall](https://www.youtube.com/watch?v=DPw2REc7LAg) <br>
 
-Associado a [Firewall Iptables](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Firewall/_edit) <br>
+Associado a [Firewall Iptables](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Firewall/) <br>
 
 **Outros**
 
