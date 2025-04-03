@@ -30,6 +30,12 @@ Associado a [Comandos do dia a dia](https://github.com/Wanderson304/Linux-CentOS
 [TAR, GZIP E GUNZIP, COMPACTANDO E DESCOMPACTANDO ARQUIVOS NO LINUX](https://www.youtube.com/watch?v=sI4lu88SejY) <br>
 [Bzip2](https://guialinux.uniriotec.br/bzip2/) <br>
 
+**SED**
+
+[Como usar o comando sed do Linux](https://www.hostgator.com.br/blog/como-usar-o-comando-sed-do-linux/?gad_source=1&gclid=CjwKCAjwwLO_BhB2EiwAx2e-35ExlEmvHpE3qRTAo9CiRws-CeB9ZboNppBk4pqvQCEdZDaIidB18BoC1M4QAvD_BwE) <br>
+[Comando SED no Linux: Uso e Exemplos](https://www.hostinger.com.br/tutoriais/como-usar-comando-sed-linux) <br>
+[Descubra o poder do comando sed para manipulação de texto no Linux](https://blog.4linux.com.br/desvendando-o-poder-do-comando-sed/) <br>
+
 **Outros**
 
 [Como Usar o Comando SCP para Transferir Arquivos no Linux](https://www.hostinger.com.br/tutoriais/usar-comando-scp-linux-para-transferir-arquivos) <br>
