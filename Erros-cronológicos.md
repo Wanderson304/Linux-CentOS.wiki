@@ -12,3 +12,4 @@
  - Na linha o temos enabled=1 mude para enabled=0
 
 06 - [Erro: yum install httpie - not working?](https://www.reddit.com/r/RockyLinux/comments/ud3o0a/dnf_install_unable_to_find_a_match_while_package/?tl=pt-br) <br>
+07 - [Erro: No Space Left on Device](https://linuxconfig.org/resolving-the-no-space-left-on-device-error-on-linux) <br>
