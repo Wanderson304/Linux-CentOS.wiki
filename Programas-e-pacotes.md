@@ -20,3 +20,7 @@ Pesquisar por algum programa ou pacote instalado
 Verificar se um programa está instalado
 - witch nome_programa <br>
 
+**Outros**
+
+[Remover Java](https://stackoverflow.com/questions/32565225/how-do-i-completly-remove-openjdk-from-redhat) <br>
+
