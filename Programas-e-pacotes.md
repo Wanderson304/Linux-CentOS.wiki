@@ -10,6 +10,9 @@ Pesquisar por algum programa ou pacote instalado
 - rpm -qa | grep [Nome ou parte do nome de um programa] <br>
 [[Exe:]] rpm -qa| grep docker
 
+Remover um programa no modo Full
+- yum remove [nome]*
+
 **Pacotes**
 
 [Como verificar e listar pacotes instalados no CentOS Linux](https://www.cyberciti.biz/faq/check-list-installed-packages-in-centos-linux/)  <br>
