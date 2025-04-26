@@ -58,6 +58,9 @@ Listar todos os arquivos e suas permissões
 - Lista todos os arquivos do diretório atual e as permissões  <br>
 ls -al
 
+Listar arquivos de um programa especifico <br>
+- ps -ef | grep -i [mysql]
+
 
 
 
