@@ -11,7 +11,8 @@ Pesquisar por algum programa ou pacote instalado
 [[Exe:]] rpm -qa| grep docker
 
 Remover um programa no modo Full
-- yum remove [nome]*
+- yum remove [nome]* <br>
+- yum -y remove php* - [[y remove sem fazer perguntas]] 
 
 **Pacotes**
 
