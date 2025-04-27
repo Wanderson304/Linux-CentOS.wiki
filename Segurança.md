@@ -14,6 +14,8 @@
 
 [Como fazer o Hardening do seu servidor Linux](https://www.untanglebrasil.com.br/como-fazer-o-hardening-do-seu-servidor-linux/) <br>
 
+Volte para [Formação Red Hat](https://github.com/Wanderson304/Linux-Red-Hat/wiki/00-%E2%80%90-Treinamento) <br>
+
 **Outros**
 
 [Configurar e proteger SSH no CentOS, Rocky e AlmaLinux 7, 8 e 9](https://serverastra.com/docs/Tutorials/Set-Up-and-Secure-SSH-on-CentOS%2C-Rocky%2C-and-AlmaLinux-7%2C-8%2C-and-9) <br>
