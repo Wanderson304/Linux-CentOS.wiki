@@ -22,7 +22,7 @@ Exibir informações de permissão de um script especifico <br>
 - ls -l Nome_do_arquivo
 
 Liberar pemissão para executar um arquivo  <br>
-- chmod 775 Nome do arquivo <br>
+- chmod 775 Nome do arquivo de script<br>
 ou 
 - chmod +x script.py <br>
 
