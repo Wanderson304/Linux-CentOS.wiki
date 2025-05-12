@@ -22,6 +22,8 @@ Associado a [Firewall Iptables](https://github.com/Wanderson304/GSI-Gestao-da-Se
 
 [How to Open and Close Ports on CentOS 9](https://greenwebpage.com/community/how-to-open-and-close-ports-on-centos-9/) - [[TOP]]<br>
 [GUIA DE SOBREVIVENCIA](https://www.digitalocean.com/community/tutorials/iptables-essentials-common-firewall-rules-and-commands) - [[TOP]] <br>
+[Allow a port range with firewalld](https://major.io/p/allow-port-range-with-firewalld/) - [[TOP]] <br>
+
 [**Como configurar um firewall usando o firewalld no CentOS 8**](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-using-firewalld-on-centos-8-pt) <br> 
 [**Como gerenciar regras no firewall do CentOS 7**](https://ajuda.rapidcloud.com.br/pt-BR/articles/2531164-como-gerenciar-regras-no-firewall-do-centos-7) <br>
 [**CentOS 8 Desativar Firewall**](https://linuxhint.com/disable-firewall-centos-8/) <br>
