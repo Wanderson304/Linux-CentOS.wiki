@@ -5,6 +5,7 @@
 [Entendendo as permissões no Linux](https://www.alura.com.br/artigos/entendendo-as-permissoes-no-linux?srsltid=AfmBOoqSwIFHayfyZ07hMJQ7wv76pNtMvOHOCIkyLgS3LYsVVh2CGy4f) <br>
 [Gerenciamento de permissões de arquivos](https://docs.redhat.com/pt-br/documentation/red_hat_enterprise_linux/8/html/configuring_basic_system_settings/file-permissions-rhel8_configuring-basic-system-settings?sc_cid=RHCTL0250000441004&gad_source=1&gclid=Cj0KCQiA_Yq-BhC9ARIsAA6fbAhYsopTL8yKmHIwuRZ-m2zzSa6TlAt_MLvyU9Z1KWnP66h1CY_se78aAu3TEALw_wcB#intro-to-file-permissions_file-permissions-rhel8) <br>
 [Gerenciamento de Permissões de Arquivos e Diretórios | CHMOD](https://www.aluiziodeveloper.com.br/08-permissoes/) - [[TOP]]<br>
+[Permissões de arquivo: chmod e chown de um jeito simples](https://www.magenteiro.com/blog/para-magenteiros/permissoes-um-jeito-simples-de-entender/) - [[TOP]] <br>
 
 **Outros**
 
