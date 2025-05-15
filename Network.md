@@ -27,6 +27,7 @@ Exibir IP da placa de rede - resumido: <br>
 Exibir IP da placa de rede - com detalhes: <br>
 [[Retorna os IPs das placas de redeb e outras informações]]
 - ip a<br>
+- ip -br a (Exibe os dados no formato tabela) <br>
 
 Testar uma porta especifica
 - nc -l porta <br>
