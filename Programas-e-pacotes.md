@@ -1,6 +1,6 @@
 **Programas**
 
-[????]() <br>
+[Básico sobre pacotes](https://www.udemy.com/course/terminal-linux-do-zero-ao-gerenciamento-de-redes/learn/lecture/8606162#overview) <br>
 [????]() <br>
 
 Listar todos os programas instalados 
