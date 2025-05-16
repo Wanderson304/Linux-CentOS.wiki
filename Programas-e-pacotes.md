@@ -6,9 +6,12 @@
 Listar todos os programas instalados 
 - rpm -qa
 
-Pesquisar por algum programa ou pacote instalado
+Pesquisar por algum programa ou pacote instalado  <br>
 - rpm -qa | grep [Nome ou parte do nome de um programa] <br>
 [[Exe:]] rpm -qa| grep docker
+
+Pesquisar por algum programa ou pacote dpkg  <br>
+dpkg -l "*nome do pacote*"
 
 Remover um programa no modo Full
 - yum remove [nome]* <br>
