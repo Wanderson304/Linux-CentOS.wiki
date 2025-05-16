@@ -11,7 +11,7 @@ Pesquisar por algum programa ou pacote instalado  <br>
 [[Exe:]] rpm -qa| grep docker
 
 Pesquisar por algum programa ou pacote dpkg  <br>
-dpkg -l "*nome do pacote*"
+- dpkg -l "*nome do pacote*"
 
 Remover um programa no modo Full
 - yum remove [nome]* <br>
