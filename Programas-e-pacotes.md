@@ -19,6 +19,8 @@ Remover um programa no modo Full
 [Como verificar e listar pacotes instalados no CentOS Linux](https://www.cyberciti.biz/faq/check-list-installed-packages-in-centos-linux/)  <br>
 [????]() <br>
 
+Pesquisar pacotes na internet: yum search [Nome do pacote]
+
 **Outros**
 
 Verificar se um programa está instalado
