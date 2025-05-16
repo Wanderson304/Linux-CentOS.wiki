@@ -14,8 +14,10 @@ Pesquisar por algum programa ou pacote dpkg  <br>
 - dpkg -l "*nome do pacote*"
 
 Remover um programa no modo Full
-- yum remove [nome]* <br>
+- yum remove [nome]* 
 - yum -y remove php* - [[y remove sem fazer perguntas]] 
+- yum purge [nome do programa] - remove todo o pacote da raiz do sistema
+- yum autoremove - remover pacotes que não estão sendo mais usados 
 
 **Pacotes**
 
