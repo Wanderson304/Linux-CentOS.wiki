@@ -27,6 +27,9 @@ Liberar pemissão para executar um arquivo  <br>
 ou 
 - chmod +x script.py <br>
 
+Mudar o dono de um arquivo ou pastas
+- chown nome_user:nome_user nome_arquivo_ou_pasta
+
 ================================================================================ <br>
 
 ![image](https://github.com/user-attachments/assets/590f2242-8f55-4e3c-9643-a326a5333f13) <br>
