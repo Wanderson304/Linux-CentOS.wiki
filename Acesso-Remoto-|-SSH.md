@@ -9,6 +9,9 @@ Associado a [GSI Gestao  da Seguranca da Informacao/SSH](https://github.com/Wand
 
 **Outros**
 
+[ssh.com](https://www.ssh.com/) <br>
+[Como acessar SSH pelo CMD e PowerShell do Windows](https://duzeru.org/pt/blog/como-acessar-ssh-pelo-cmd-e-powershell-do-windows) <br>
+
 [Como configurar as chaves SSH](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys-on-ubuntu-20-04-pt) - [[TOP]] <br>
 [Gerando e usando chaves SSH para autenticação de host remoto](https://cloud.ibm.com/docs/ssh-keys?topic=ssh-keys-generating-and-using-ssh-keys-for-remote-host-authentication&locale=pt-BR) <br>
 
