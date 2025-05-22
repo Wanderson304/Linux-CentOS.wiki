@@ -9,6 +9,7 @@ Associado a [GSI Gestao  da Seguranca da Informacao/SSH](https://github.com/Wand
 
 **Outros**
 
+[Como configurar as chaves SSH](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys-on-ubuntu-20-04-pt) - [[TOP]] <br>
 [A conexão do servidor OpenSSH cai após alguns minutos de inatividade](https://www.cyberciti.biz/tips/open-ssh-server-connection-drops-out-after-few-or-n-minutes-of-inactivity.html) - [[TOP]] <br>
 [How do I restart sshd daemon on Linux or Unix?](https://www.cyberciti.biz/faq/how-do-i-restart-sshd-daemon-on-linux-or-unix/) <br>
 [How to Connect to a CentOS 7 Server via Remote Desktop Connection using xRDP](https://draculaservers.com/tutorials/install-xrdp-centos/) <br>
