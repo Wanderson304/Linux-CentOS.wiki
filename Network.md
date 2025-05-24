@@ -32,6 +32,12 @@ Exibir IP da placa de rede - com detalhes: <br>
 Testar uma porta especifica
 - nc -l porta <br>
 
+Exibir tabela de rotas e interfaces associadas 
+- ip route show <br>
+
+Exibir tabela de rotas e Gatway 
+- rout -n <br>
+
 **Erros**
 
 [Bash: ifconfig: command not found](https://sempreupdate.com.br/ifconfig-command-not-found-como-corrigir-debian-ubuntu-linux-mint/) <br>
