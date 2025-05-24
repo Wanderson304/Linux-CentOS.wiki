@@ -13,6 +13,9 @@
 
 **Comandos**
 
+Exibir todas as informações das interfaces de redes
+- nmcli
+
 Pesquisar se uma porta está sendo usada: <br>
 - netstat -an | grep [[ [numero da porta] ]]  <br>
 
