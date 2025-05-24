@@ -10,6 +10,7 @@
 [How to Configure CentOS and Rocky Linux Network Settings](https://phoenixnap.com/kb/configure-centos-network-settings) - [[TOP]] <br>
 [How Do I Find Out My Linux Gateway / Router IP Address?](https://www.cyberciti.biz/faq/how-to-find-gateway-ip-address/) - [[TOP]] <br>
 [Formação em OpenVPN](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Servidor-de-VPN) <br>
+[How to configure a static IP address on CentOS 7 / RHEL 7](https://www.cyberciti.biz/faq/howto-setting-rhel7-centos-7-static-ip-configuration/) <br>
 
 **Comandos**
 
