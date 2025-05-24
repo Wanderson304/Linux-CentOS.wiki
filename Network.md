@@ -45,4 +45,5 @@ Exibir tabela de rotas e Gatway
 
 **Outros**
 
-[8 Netcat (nc) Command with Examples](https://www.tecmint.com/netcat-nc-command-examples/?fbclid=IwAR3kdAZGosO7LhYy_8CeZAGPttx0kJAzY1Z843KuFNEDHSPiYv9Ce96a2b8) - Utilitário para validação de porta e trafego de rede
+[8 Netcat (nc) Command with Examples](https://www.tecmint.com/netcat-nc-command-examples/?fbclid=IwAR3kdAZGosO7LhYy_8CeZAGPttx0kJAzY1Z843KuFNEDHSPiYv9Ce96a2b8) - Utilitário para validação de porta e trafego de rede <br>
+[Como faço para descobrir o endereço IP do meu gateway/roteador Linux?](https://www.cyberciti.biz/faq/how-to-find-gateway-ip-address/) <br>
