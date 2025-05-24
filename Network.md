@@ -18,7 +18,10 @@ Exibir todas as informações das interfaces de redes
 - nmcli
 
 Exibir status das interfaces / Devices 
-- nmcli -p dev
+- nmcli -p dev 
+
+Exibir informações d euma interface especiifica
+- ip a show mome_da_interface
 
 Pesquisar se uma porta está sendo usada: <br>
 - netstat -an | grep [[ [numero da porta] ]]  <br>
