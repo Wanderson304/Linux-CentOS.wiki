@@ -49,6 +49,9 @@ Localizar um arquivo usando o nome ou parte do nome
 ls /tmp/ | grep nmap
 
 Localizar uma extensão de arquivo 
+
+[procurando arquivos no Linux](https://www.alura.com.br/artigos/procurando-arquivos-no-linux#:~:text=Introdu%C3%A7%C3%A3o%3A%20procurando%20arquivos%20no%20Linux,(%2Dname)%20que%20queremos.) <br>
+
 - listar qualquer coisa no caminho /tmp/ que que a extensão seja .tar <br>
 - ls pode ser substituído por qualquer outro comando <br>
 - /tem/ pode ser qualquer outro caminho <br>
