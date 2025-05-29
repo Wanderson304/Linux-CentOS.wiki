@@ -51,6 +51,9 @@ Exibir tabela de rotas e interfaces associadas
 Exibir tabela de rotas e Gatway 
 - rout -n <br>
 
+Configurar rede de forma gráfica
+- nmtui <br>
+
 **Erros**
 
 [Bash: ifconfig: command not found](https://sempreupdate.com.br/ifconfig-command-not-found-como-corrigir-debian-ubuntu-linux-mint/) <br>
