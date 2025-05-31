@@ -49,7 +49,7 @@ Exibir tabela de rotas e interfaces associadas
 - ip route show <br>
 
 Exibir tabela de rotas e Gatway 
-- rout -n <br>
+- route -n <br>
 
 Configurar rede de forma gráfica
 - nmtui <br>
