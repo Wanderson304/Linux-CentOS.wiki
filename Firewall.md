@@ -3,6 +3,9 @@
 Associado a Linux-Red-Hat [Firewall](https://github.com/Wanderson304/Linux-Red-Hat/wiki/Firewall) <br>
 
 **Formação**
+
+[[Observação:]] O firewall do CentOS e Red hat padrão é o  firewalld
+
 0 - [Como abrir uma porta no Linux](https://www.digitalocean.com/community/tutorials/opening-a-port-on-linux) <br>
 0 - [Entendendo como um Firewall Linux funciona](https://www.youtube.com/watch?v=ZSyBtDnkldc) - [[TOP]] <br>
 1 - [ Firewall com Linux - Netfilter](https://www.youtube.com/watch?v=KphArL-8RjA&t=8s) <br>
