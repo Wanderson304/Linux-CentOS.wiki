@@ -6,6 +6,12 @@
 Listar todos os programas instalados 
 - rpm -qa
 
+Listar todos os programas instalados 
+- dnf module list
+
+Listar/pesquisar um programa especifico
+- dnf module list nome_programa
+
 Pesquisar por algum programa ou pacote instalado  <br>
 - rpm -qa | grep [Nome ou parte do nome de um programa] <br>
 [[Exe:]] rpm -qa| grep docker
