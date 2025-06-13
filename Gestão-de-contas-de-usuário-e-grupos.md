@@ -1,4 +1,4 @@
-**Gestão de cotas de usuário e grupos**
+**Gestão de contas de usuário e grupos**
 
 **Usuarios**
 
@@ -22,4 +22,8 @@
 
 Matar a sessão de um usuário especifico<br>
 - pk -u Nome_do_usuario <br>
+
+**Outros**
+
+[Como habilitar o login como Root no Ubuntu](https://meuhub.com.br/como-habilitar-o-login-como-root-no-ubuntu/) <br>
 
