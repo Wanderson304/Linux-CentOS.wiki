@@ -17,6 +17,9 @@ Para instalar use o comando: [[apt  install network-manager]]
 
 **Comandos**
 
+Exibir todas as informações das interfaces de rede
+- ifconfig
+
 Exibir todas as informações das interfaces de redes
 - nmcli
 
