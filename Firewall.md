@@ -50,3 +50,4 @@ Associado a [Firewall Iptables](https://github.com/Wanderson304/GSI-Gestao-da-Se
 **Erros**
 
 [Firewalld is not running [closed]](https://stackoverflow.com/questions/63085297/firewalld-is-not-running) <br>
+[Erro 504 gateway timeout](https://phoenixnap.com/kb/disable-selinux-centos-rocky-linux) - Geralmente erro de permissão, porta ou Bloqueio do SELinux <br>
