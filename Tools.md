@@ -5,3 +5,4 @@
 
 [Install HTTPie on Linux](https://www.geeksforgeeks.org/install-and-use-httpie-on-linux/) - [[TOP]]<br>
 [Install HTTPie on Linux | Web](https://httpie.io/desktop) - [[TOP]]<br>
+[Netcat](https://www.certificacaolinux.com.br/comando-linux-netcat/) Ferramenta de rede <br>
