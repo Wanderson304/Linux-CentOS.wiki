@@ -11,6 +11,7 @@
 [How Do I Find Out My Linux Gateway / Router IP Address?](https://www.cyberciti.biz/faq/how-to-find-gateway-ip-address/) - [[TOP]] <br>
 [Formação em OpenVPN](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Servidor-de-VPN) <br>
 [Como configurar as configurações de rede do CentOS e do Rocky Linux](https://phoenixnap.com/kb/configure-centos-network-settings) <br>
+[Configuração de encaminhamento de pacote entre placas de redes](https://www.udemy.com/course/terminal-linux-do-zero-ao-gerenciamento-de-redes/learn/lecture/8475632#overview) - [[TOP]] <br>
 
 [[Bbs:]] Sua ferramenta de gerencimento local de rede é o network-manager para qualquer distribuição linux <br>
 Para instalar use o comando: [[apt  install network-manager]]
