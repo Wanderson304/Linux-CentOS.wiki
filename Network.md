@@ -39,12 +39,11 @@ Retornar os IPs, serviços e usuarios conectados que estão usando a porta <br>
 
 Exibir IP da placa de rede - resumido: <br>
 [[Retorna os IPs das placas de rede]]
-- ip -br -c a <br>
+- ip -c -br a <br>
 
-Exibir IP da placa de rede - com detalhes: <br>
-[[Retorna os IPs das placas de redeb e outras informações]]
-- ip a<br>
-- ip -br a (Exibe os dados no formato tabela) <br>
+Exibir IP da placa de rede - com detalhes (colorido): <br>
+[[Retorna os IPs das placas de rede e outras informações]]
+- ip -c a<br>
 
 Testar uma porta especifica
 - nc -l porta <br>
