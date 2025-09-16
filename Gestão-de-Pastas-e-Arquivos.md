@@ -40,6 +40,7 @@ Associado a [Comandos do dia a dia](https://github.com/Wanderson304/Linux-CentOS
 
 [Como Usar o Comando SCP para Transferir Arquivos no Linux](https://www.hostinger.com.br/tutoriais/usar-comando-scp-linux-para-transferir-arquivos) <br>
 [Comando cp no Linux (copia arquivos) [Guia Básico]](https://www.certificacaolinux.com.br/comando-linux-cp/) <br>
+[Descobrir tamnho de arquivos e pastas](https://www.alura.com.br/artigos/como-visualizar-o-tamanho-de-diretorios-no-linux?utm_term=&utm_campaign=topo-aon-search-gg-dsa-artigos_conteudos&utm_source=google&utm_medium=cpc&campaign_id=11384329873_164068945139_703934879696&utm_id=11384329873_164068945139_703934879696&hsa_acc=7964138385&hsa_cam=topo-aon-search-gg-dsa-artigos_conteudos&hsa_grp=164068945139&hsa_ad=703934879696&hsa_src=g&hsa_tgt=dsa-1298415354460&hsa_kw=&hsa_mt=&hsa_net=google&hsa_ver=3&gad_source=1&gad_campaignid=11384329873&gbraid=0AAAAADpqZICCx13CZP47YdpbcCTkwLxmI&gclid=CjwKCAjwlaTGBhANEiwAoRgXBXpteK7QKdnTRYODWkmVwbFznhhHUh5tWLf9F5ujorcuKxZIO77YTRoC3x8QAvD_BwE) - [[TOP]] <br>
 
 **Comandos**
 
