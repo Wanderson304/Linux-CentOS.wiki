@@ -39,6 +39,7 @@ Associado a [Comandos do dia a dia](https://github.com/Wanderson304/Linux-CentOS
 **Outros**
 
 [Como Usar o Comando SCP para Transferir Arquivos no Linux](https://www.hostinger.com.br/tutoriais/usar-comando-scp-linux-para-transferir-arquivos) <br>
+[Comando cp no Linux (copia arquivos) [Guia Básico]](https://www.certificacaolinux.com.br/comando-linux-cp/) <br>
 
 **Comandos**
 
