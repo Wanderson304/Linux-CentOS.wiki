@@ -25,6 +25,7 @@ Associado a [Comandos do dia a dia](https://github.com/Wanderson304/Linux-CentOS
 
 **Compactação de arquivos** 
 
+[Compactando e descompactando arquivos com o zip](https://www.alura.com.br/artigos/linux-compactando-e-descompactando-arquivos-com-o-zip?utm_term=&utm_campaign=topo-aon-search-gg-dsa-artigos_conteudos&utm_source=google&utm_medium=cpc&campaign_id=11384329873_164068945139_703934879696&utm_id=11384329873_164068945139_703934879696&hsa_acc=7964138385&hsa_cam=topo-aon-search-gg-dsa-artigos_conteudos&hsa_grp=164068945139&hsa_ad=703934879696&hsa_src=g&hsa_tgt=dsa-1298415354460&hsa_kw=&hsa_mt=&hsa_net=google&hsa_ver=3&gad_source=1&gad_campaignid=11384329873&gbraid=0AAAAADpqZIDRxVXlsX18M1-MUkXckZ-e_&gclid=CjwKCAjwobnGBhBNEiwAu2mpFNR9tBnEMfZHD82JDXh2rOsmdwzFcXg50sPFYyYUobNxDgMuXEGqqRoCZDUQAvD_BwE) <br>
 [Comprimir arquivos com gzip2](https://www.udemy.com/course/terminal-linux-do-zero-ao-gerenciamento-de-redes/learn/lecture/8467080?start=525#overview) <br>
 [Comprimir arquivos com gzip e bzip2 no Linux](https://www.youtube.com/watch?v=5VQzRK0ljMs) <br>
 [TAR, GZIP E GUNZIP, COMPACTANDO E DESCOMPACTANDO ARQUIVOS NO LINUX](https://www.youtube.com/watch?v=sI4lu88SejY) <br>
