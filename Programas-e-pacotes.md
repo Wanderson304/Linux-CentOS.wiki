@@ -37,6 +37,15 @@ Pesquisar pacotes na internet: yum search [Nome do pacote]
 Verificar se um programa está instalado
 - witch nome_programa <br>
 
+**Erros**
+
+Erro: Impossível de encontrar uma correspondência <br>
+Solução: <br>
+# Instale o repositório EPEL se ainda não estiver instalado <br>
+sudo dnf install epel-release # ou sudo yum install epel-release <br>
+
+# Tente instalar o pacote desejado novamente <br>
+
 **Outros**
 
 [Remover Java](https://stackoverflow.com/questions/32565225/how-do-i-completly-remove-openjdk-from-redhat) <br>
