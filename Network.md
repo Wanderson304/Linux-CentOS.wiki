@@ -46,22 +46,43 @@ Exibir IP da placa de rede - com detalhes (colorido): <br>
 [[Retorna os IPs das placas de rede e outras informações]]
 - ip -c a<br>
 
-Testar uma porta especifica
+Testar uma porta especifica <br>
 - nc -l porta <br>
 
-Exibir tabela de rotas e interfaces associadas 
+Exibir tabela de rotas e interfaces associadas <br>
 - ip route show <br>
 
-Exibir tabela de rotas e Gatway 
+Exibir tabela de rotas e Gatway  <br>
 - route -n <br>
 
-Configurar rede de forma gráfica
+Configurar rede de forma gráfica <br>
 - nmtui <br>
 
-Exibir qual processo está usando x porta
+Exibir qual processo está usando x porta <br>
 - lsof -i :numero_porta
 
-**Erros**
+# Listar todas as portas TCP e UDP escutando (listening) <br>
+ss -tuln <br>
+# ou <br>
+netstat -tuln <br>
+
+# Verificar quais processos usam portas (lsof, para TCP e UDP) <br>
+sudo lsof -i -P -n <br>
+
+# Verificar qual processo está usando a porta SSH (22) <br>
+sudo lsof -i :22 <br>
+# ou <br>
+sudo fuser 22/tcp <br>
+
+# Listar apenas conexões TCP ativas e escutando <br>
+netstat -tlnp <br>
+# ou <br>
+ss -tlp <br>
+
+Informação de uma porta especifica <br>
+ss -tulnp | grep :<porta> <br>
+
+**Erros** <br>
 
 [Bash: ifconfig: command not found](https://sempreupdate.com.br/ifconfig-command-not-found-como-corrigir-debian-ubuntu-linux-mint/) <br>
 [Bash: IP: command not found](https://stackoverflow.com/questions/42679270/docker-bash-ip-command-not-found) <br>
