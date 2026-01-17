@@ -5,7 +5,7 @@ Associado a [Linux-Mint](https://github.com/Wanderson304/Linux-Mint/wiki/Forma%C
 Associado a [Linux XFCE](https://github.com/Wanderson304/Linux-XFCE-Interface/wiki/Documenta%C3%A7%C3%A3o) <br>
 Associado a [Zorin OS](https://github.com/Wanderson304/Linux-Zorin-OS-Inteface-/wiki/Forma%C3%A7%C3%A3o) <br>
 
-**Obs:** no momento o Linux com melhor interface é o Zorion 
+**[[Obs:]]** no momento o Linux com melhor interface é o Zorion 
 
 [Distribuições de Linux para Desktop](https://techstart.xyz/linux/melhores-distribuicoes-linux-para-desktop/) <br>
 [Tutorial: KDE com o visual do W10](https://www.youtube.com/watch?v=0xpRtR_3iCA&feature=youtu.be&fbclid=IwAR3dDX-RPSJsGtzY7emY64DfsmV5aZK7AdxNNpX7qerCoQEKVz3WmY_EWV0) <br>
