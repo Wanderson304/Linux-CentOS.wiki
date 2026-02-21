@@ -1,7 +1,6 @@
 **Gestão de Pastas e Arquivos**
 
 Associado a [Comandos do dia a dia](https://github.com/Wanderson304/Linux-CentOS/wiki/Comandos-do-dia-a-dia) <br>
-Associado a [Linux-CentOS/Log](https://github.com/Wanderson304/Linux-CentOS/wiki/Log) <br>
 Associado a [Linux Red Hat/Troubleshooting](https://github.com/Wanderson304/Linux-Red-Hat/wiki/Troubleshooting) <br>
 
 [Como remover todos os arquivos em um diretório no Linux](https://recoverit.wondershare.com.br/file-recovery/remove-all-files-directory-linux.html?gad_source=1&gclid=Cj0KCQiAjMKqBhCgARIsAPDgWlxZ5gunNzX53tK5fEzUaLrzxFqpneJmXZviOvjQNTRBmQ1_YOcEv1QaAuc5EALw_wcB) <br>
